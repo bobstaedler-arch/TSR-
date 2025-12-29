@@ -1,0 +1,153 @@
+ion-content {
+    --background: linear-gradient(82.08deg, #FFFFFF 3.01%, #F4F7FF 150.13%) !important;
+    --padding-bottom: 69px !important;
+
+    ion-row.channelRow {
+        padding-top: 25px;
+
+        ion-col {
+            padding: 0;
+
+            h3 {
+                font-family: var(--font-IB);
+                font-style: normal;
+                font-size: 24px;
+                line-height: 29px;
+                color: #0D253C;
+                padding-left: 14px;
+                float: left;
+                margin: 0;
+                display: -webkit-box;
+                -webkit-line-clamp: 1;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .slider {
+                display: flex;
+                overflow: auto;
+            }
+
+            ion-chip {
+                background: #FFFFFF;
+                border: 1px solid #EEEEEE;
+                border-radius: 25px;
+                font-family: var(--font-IB);
+                font-style: normal;
+                font-size: 14px;
+                line-height: 17px;
+                text-align: center;
+                color: #262262;
+                height: 43px;
+
+                ion-label {
+                    margin: 0 auto;
+                    white-space: nowrap;
+                }
+            }
+
+            ion-chip.activeChip {
+                background: #93569e;
+                border-color: #93569e;
+                color: #FFFFFF;
+            }
+        }
+    }
+
+    ion-row.content-row {
+        padding: 17px 0px;
+
+        .colPadding {
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+
+        ion-col {
+
+            ion-card {
+                margin: 0px;
+                border-radius: 28px;
+                background-size: cover;
+                background-repeat: no-repeat;
+                // background-image: url('../../assets/images/feature-image.svg');
+                width: 95%;
+                margin: 0 auto;
+
+                ion-card-content {
+                    height: 210px;
+                    padding: 0 20px;
+                    // background: linear-gradient(180deg, rgba(255, 255, 255, 0.3) 27.6%, #262262 100%);
+                    // mix-blend-mode: multiply;
+                    border-radius: 28px;
+
+                    ion-button {
+                        border-radius: 10px;
+                        top: 17px;
+                        left: 50%;
+                        transform: translateX(-50%);
+                        position: absolute;
+                        font-family: var(--font-IB);
+                        font-style: normal;
+                        font-size: 14px;
+                        line-height: 17px;
+                        color: #FFFFFF;
+                    }
+
+
+                    h3 {
+                        font-family: var(--font-IB);
+                        font-style: normal;
+                        font-size: 16px;
+                        line-height: 19px;
+                        color: #000000;
+                        display: -webkit-box;
+                        -webkit-line-clamp: 2;
+                        -webkit-box-orient: vertical;
+                        overflow: hidden;
+                        text-align: left;
+                        position: absolute;
+                        bottom: 30px;
+                        left: 14px;
+                        padding: 0;
+                        width: 78%;
+                    }
+                }
+            }
+        }
+    }
+
+    #skeleton.featureRow {
+        width: 100%;
+        padding: 0;
+
+        .itemInner {
+            width: 100%;
+            padding: 0px 14px;
+
+            ion-label {
+                float: left;
+                width: 100%;
+
+                p {
+                    float: left;
+                    width: 100%;
+
+                    .skeltonText_1 {
+                        float: left;
+                        margin:5px;
+                        width: 163px;
+                        height: 190px;
+                        border-radius: 28px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+app-tabs {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

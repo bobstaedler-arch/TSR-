@@ -1,0 +1,202 @@
+<ion-header>
+  <ion-row class="header-section">
+    <ion-col size="12">
+      <ion-back-button mode="ios" class="back-btn"></ion-back-button>
+    </ion-col>
+  </ion-row>
+</ion-header>
+
+<!-- <ion-header>
+  <ion-toolbar>
+    <ion-buttons>
+      <ion-back-button mode="ios"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header> -->
+
+<ion-content>
+
+  <ion-row *ngIf="item">
+    <ion-col class="ion-no-padding">
+
+      <ion-row>
+        <ion-col class="content-img ion-no-padding"
+          style="background-image: url({{imageUrl}}{{item.feature_img}}), url('assets/images/feature-image.jpg')">
+          <div class="shade-section"></div>
+        </ion-col>
+      </ion-row>
+
+      <ion-row class="content-details">
+        <ion-col class="ion-no-padding" size="12">
+          <h6 class="ion-no-margin">{{item.title}}</h6>
+          <div class="ion-no-margin" innerHtml="{{item.description}}"></div>
+        </ion-col>
+
+      </ion-row>
+
+    </ion-col>
+  </ion-row>
+
+  <ion-row *ngIf="item">
+    <!-- <ion-col size="12">
+      <div class="content-headers">
+        <p class="content-detail">
+          {{item.content_type}}
+        </p>
+        <h3 class="content-name">{{item.title}}</h3>
+        <p class="content-city">
+          <span class="content-time">{{item.publish_time.replace(' ', 'T') | date: "MMM dd,yyyy"
+            }}</span>
+        </p>
+      </div>
+    </ion-col> -->
+    <ion-col size="12">
+      <!-- <div innerHTML="{{item.description}}" class="ion-no-margin content-details-inner"></div> -->
+      <ion-row class="videos-row">
+        <ion-col size="12" class="video-pdf" *ngFor="let media of item.meta">
+          <div class="card-back" (click)="openUrl(media.value);" *ngIf="media.key == 'media_img'"
+            style="background-image: url({{imageUrl}}{{media.value}})">
+            <div class="card-overlay-image"></div>
+          </div>
+
+          <div *ngIf="media.key == 'media_video_thumbnail'" class="card-back video-img"
+            style="background-image: url({{imageUrl}}{{media.value}}), url('assets/images/feature-image.jpg')">
+          </div>
+
+          <div class="link-color" *ngIf="media.key == 'media_video_url'" (click)="videoopenUrl(media.value);">
+            Link : {{media.value}}
+          </div>
+
+          <div *ngIf="media.key == 'media_vimeo_thumbnail'" class="card-back video-img"
+            style="background-image: url({{imageUrl}}{{media.value}}), url('assets/images/feature-image.jpg')">
+          </div>
+
+          <div class="link-color" *ngIf="media.key == 'media_vimeo_url'" (click)="videoopenUrl(media.value);">
+            Link : {{media.value}}
+          </div>
+
+          <!-- <div class="video-background">
+            <div *ngIf="media.key == 'media_vimeo_thumbnail'" class="card-back video-img"
+              style="background-image: url({{media.value}}), url('assets/images/about-back.jpg')">
+            </div>
+            <div class="play-btn card-overlay" *ngIf="media.key == 'media_vimeo_url'">
+              <ion-icon name="play-circle-outline" (click)="videoopenUrl(media.value);"></ion-icon>
+            </div>
+          </div> -->
+
+          <!-- <div *ngIf="media.key == 'media_video_thumbnail' || media.key == 'media_video_url'" class="card-back"
+            style="background-image: url({{imageUrl}}{{media.value}}), url('assets/images/about-back.jpg')"
+            (click)="videoopenUrl(media.value);">
+            <div class="card-overlay">
+              <ion-icon name="play-circle-outline"></ion-icon>
+            </div>
+          </div> -->
+
+          <!-- <div *ngIf="media.key == 'media_vimeo_thumbnail' || media.key == 'media_vimeo_url'" class="card-back"
+            style="background-image: url({{media.value}}), url('assets/images/about-back.jpg')"
+            (click)="videoopenUrl(media.value);">
+            <div class="card-overlay">
+              <ion-icon name="play-circle-outline"></ion-icon>
+            </div>
+          </div> -->
+
+          <div *ngIf="media.key == 'schedule_pdf' || media.key == 'schedule_pdf_file_name'">
+            <div class="pdfSection" (click)="openUrl(media.value)" *ngIf="media.key == 'schedule_pdf'">
+              <img src="assets/icon/pdf_file.png" alt="" />
+            </div>
+            <p class="ion-no-margin" *ngIf="media.key == 'schedule_pdf_file_name'">{{media.value}}.pdf</p>
+          </div>
+
+          <div *ngIf="media.key == 'learning_module_pdf' || media.key == 'learning_module_pdf_file_name'">
+            <div class="pdfSection" (click)="openUrl(media.value)" *ngIf="media.key == 'learning_module_pdf'">
+              <img src="assets/icon/pdf_file.png" alt="" />
+            </div>
+            <p class="ion-no-margin" *ngIf="media.key == 'learning_module_pdf_file_name'">{{media.value}}.pdf</p>
+          </div>
+
+          <div *ngIf="media.key == 'presentation_pdf' || media.key == 'presentation_pdf_file_name'">
+            <div class="pdfSection" (click)="openUrl(media.value)" *ngIf="media.key == 'presentation_pdf'">
+              <img src="assets/icon/pdf_file.png" alt="" />
+            </div>
+            <p class="ion-no-margin" *ngIf="media.key == 'presentation_pdf_file_name'">{{media.value}}.pdf</p>
+          </div>
+
+          <div *ngIf="media.key == 'letter_pdf' || media.key == 'letter_pdf_file_name'">
+            <div class="pdfSection" (click)="openUrl(media.value)" *ngIf="media.key == 'letter_pdf'">
+              <img src="assets/icon/pdf_file.png" alt="" />
+            </div>
+            <p class="ion-no-margin" *ngIf="media.key == 'letter_pdf_file_name'">{{media.value}}.pdf</p>
+          </div>
+
+        </ion-col>
+      </ion-row>
+    </ion-col>
+
+    <ion-col class="ion-no-padding" *ngIf="quizResponse && quizResponse.code != 'question_not_exist'">
+      <ion-card class="question-model">
+        <ion-badge *ngIf='quizResponse.data.question_bank.type == TYPE.quiz'>Quiz</ion-badge>
+        <ion-badge *ngIf='quizResponse.data.question_bank.type == TYPE.survey'>Survey</ion-badge>
+        <h4 class="ion-no-margin">{{quizResponse.data.question_bank.name}}</h4>
+        <hr class="hrline">
+        <ion-row class="" *ngIf="quizResponse.data">
+          <ion-col class="ion-no-padding">
+            <p class="ion-no-margin question" *ngIf='quizResponse.code != "already_submitted"'>Question
+              <span>{{quizResponse.data.total_questions}}</span>
+            </p>
+            <p class="ion-no-margin question"
+              *ngIf='quizResponse.code == "already_submitted" && quizResponse.data.question_bank.type == TYPE.quiz'>
+              Result
+              <span>({{quizResponse.data.result.correct}}</span>/<span>{{quizResponse.data.result.total}})</span>
+            </p>
+          </ion-col>
+          <ion-col class="ion-no-padding ion-text-right">
+            <p class="ion-no-margin question">Total Participants <span>{{quizResponse.data.count.attempted_user}}</span>
+            </p>
+          </ion-col>
+        </ion-row>
+
+        <ion-button expand="block" (click)="openModal()" class="btnmodel"
+          *ngIf='quizResponse.code != "already_submitted"'>Click here to Participate</ion-button>
+
+        <ion-button class="ion-text-center btnmodel" *ngIf='quizResponse.code == "already_submitted"'
+          [queryParams]="{type: quizResponse.data.question_bank.type,correct:quizResponse.data.result.correct,total:quizResponse.data.result.total }"
+          routerLink="/thank-you">
+          Result Show&nbsp;
+          <span *ngIf='quizResponse.data.question_bank.type == TYPE.quiz'> Quiz</span>
+          <span *ngIf='quizResponse.data.question_bank.type == TYPE.survey'> Survey</span>!
+        </ion-button>
+      </ion-card>
+    </ion-col>
+
+  </ion-row>
+
+  <!-- <p>{{ message }}</p> -->
+
+  <div id="skeleton" class="itemList" *ngIf="!item">
+    <div class="itemInner">
+      <ion-label>
+        <h3>
+          <ion-skeleton-text class="skeltonText_1" animated></ion-skeleton-text>
+        </h3>
+        <h3>
+          <ion-skeleton-text class="skeltonText_2" animated></ion-skeleton-text>
+        </h3>
+
+        <p *ngFor="let skel of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,]">
+          <ion-skeleton-text class="skeltonText_3" animated></ion-skeleton-text>
+        </p>
+      </ion-label>
+    </div>
+  </div>
+
+
+</ion-content>
+
+
+<ion-footer class="ion-no-border">
+  <ion-row class="footer-section">
+    <ion-col>
+      <div class="footer-border"></div>
+    </ion-col>
+  </ion-row>
+</ion-footer>

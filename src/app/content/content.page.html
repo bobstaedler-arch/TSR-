@@ -1,0 +1,257 @@
+<ion-header>
+  <ion-row 
+  style="background-image: url('{{imageUrl}}{{allChannels?.channel?.bg_img}}') , url('assets/images/content-header.png')">
+    <ion-col size="12">
+      <div class="back-btn">
+        <ion-back-button mode="ios" icon="chevron-back-outline"></ion-back-button>
+      </div>
+      <div>
+        <h3 class="ion-no-margin">{{allChannels?.channel?.name}}</h3>
+      </div>
+      <div class="ion-no-margin" *ngIf="!allChannels">
+        <ion-skeleton-text class="skeltonText_1" animated></ion-skeleton-text>
+      </div>
+    </ion-col>
+  </ion-row>
+</ion-header>
+
+<ion-content>
+
+  <div class="frame-section">
+    <div class="header-content-holder" *ngIf="allChannels && allChannels.channel.template !== 'Template 2'">
+      <div *ngIf="filterList.length > 0" class="slider">
+        <div>
+          <ion-chip [ngClass]="{'activeChip': 'all'==activeCategory }" (click)="filterContent('all')">
+            <ion-label>All</ion-label>
+          </ion-chip>
+        </div>
+        <div *ngFor="let filter of categorytype">
+          <ion-chip [ngClass]="{'activeChip': filter.name==activeCategory }" (click)="filterContent(filter.name)">
+            <ion-label>{{filter.name}}</ion-label>
+          </ion-chip>
+        </div>
+      </div>
+    </div>
+
+    <!-- template 1  -->
+    <div *ngIf="allChannels && allChannels.channel.template !== 'Template 2'">
+      <div *ngFor="let item of finalChannelContentList">
+
+        <div *ngIf="item.list.length>0">
+          <ion-row class="featureRow"
+            *ngIf="item.categoryValue.name ==='About us' || item.categoryValue.name ==='Schedule' || item.categoryValue.name ==='Article'">
+            <ion-col class="ion-no-padding">
+              <h3 class="title ion-no-margin" *ngIf="item.categoryValue.name ==='About us'">{{item.categoryValue.name}}
+              </h3>
+              <h3 class="title ion-no-margin" *ngIf="item.categoryValue.name ==='Schedule'">{{item.categoryValue.name}}
+              </h3>
+              <h3 class="title ion-no-margin" *ngIf="item.categoryValue.name ==='Article'">{{item.categoryValue.name}}
+              </h3>
+              <swiper-container class="featureSlide" [slidesPerView]="2">
+                <swiper-slide *ngFor="let channel of item.list">
+                  <ion-card [routerLink]="['/content-detail/' ,channel.id]"
+                    style="background-image: url('{{imageUrl}}{{channel.feature_img}}') , url('assets/images/feature-image.jpg')">
+                  </ion-card>
+                  <div>
+                    {{channel.title}}
+                  </div>
+                </swiper-slide>
+              </swiper-container>
+            </ion-col>
+          </ion-row>
+        </div>
+
+        <!-- Campaign section -->
+        <div *ngIf="item.list.length>0">
+          <ion-row class="announcement-section"
+            *ngIf="item.categoryValue.name ==='Campaign' || item.categoryValue.name ==='Presentations'">
+            <ion-col size="12" class="ion-no-padding" *ngIf="item.categoryValue.name ==='Campaign'">
+              <h3 class="title ion-no-margin">{{item.categoryValue.name}}</h3>
+            </ion-col>
+            <ion-col size="12" class="ion-no-padding" *ngIf="item.categoryValue.name ==='Presentations'">
+              <h3 class="title ion-no-margin">{{item.categoryValue.name}}</h3>
+            </ion-col>
+            <ion-col class="ion-no-padding">
+              <swiper-container class="announcement-slider" [slidesPerView]="1.9">
+                <swiper-slide *ngFor="let channel of item.list">
+                  <img src="assets/icon/newtag.svg" alt=" " class="live-tag" />
+                  <ion-card [routerLink]="['/content-detail/' ,channel.id]">
+                    <div class="event-img"
+                      style="background-image: url('{{imageUrl}}{{channel.feature_img}}') , url('assets/images/feature-image.jpg')">
+                      <div class="bottom-content">
+                        {{channel.title}}
+                      </div>
+                    </div>
+                  </ion-card>
+                </swiper-slide>
+              </swiper-container>
+            </ion-col>
+          </ion-row>
+        </div>
+
+        <!-- Announcements section End -->
+
+        <!-- Event section -->
+        <div *ngIf="item.list.length>0">
+          <ion-row class="Events-section" *ngIf="item.categoryValue.name ==='Events'">
+            <ion-col size="12" class="ion-no-padding">
+              <h3 class="title ion-no-margin">{{item.categoryValue.name}}</h3>
+            </ion-col>
+            <ion-col class="ion-no-padding">
+              <swiper-container class="event-slider" [slidesPerView]="1.7">
+                <swiper-slide *ngFor="let channel of item.list">
+                  <img src="assets/icon/live-tag.svg" alt=" " class="live-tag" />
+                  <ion-card [routerLink]="['/content-detail/' ,channel.id]">
+                    <div class="event-img"
+                      style="background-image: url('{{imageUrl}}{{channel.feature_img}}') , url('assets/images/feature-image.jpg')">
+                      <div class="bottom-content">
+                        <p class="ion-no-margin">
+                          {{channel.title}}
+                        </p>
+                        <ion-row class="bottom-event">
+                          <ion-col class="ion-no-padding" size="5"><img src="assets/icon/location.svg" alt=" " />12
+                            Km</ion-col>
+                          <ion-col class="ion-no-padding" size="7"><img src="assets/icon/clock.svg"
+                              alt=" " />{{channel.created_at.replace(' ', 'T') | date: "dd MMM,yyyy"}}</ion-col>
+                        </ion-row>
+                      </div>
+                    </div>
+                  </ion-card>
+                </swiper-slide>
+              </swiper-container>
+            </ion-col>
+          </ion-row>
+        </div>
+
+        <!-- Event section end -->
+
+        <!-- Letter section -->
+        <div *ngIf="item.list.length>0">
+          <ion-row class="letter-section" *ngIf="item.categoryValue.name ==='Letters'">
+            <ion-col size="12" class="letter-header ion-no-padding">
+              <h3 class="title ion-no-margin">{{item.categoryValue.name}}</h3>
+              <!-- <p class="ion-no-margin">Show All</p> -->
+            </ion-col>
+            <ion-col>
+              <swiper-container [slidesPerView]="3">
+                <swiper-slide class="letter-slider" *ngFor="let channel of item.list">
+                  <div class="letter-bottom" [routerLink]="['/content-detail/' ,channel.id]">
+                    <div
+                      style="background-image: url('{{imageUrl}}{{channel.feature_img}}') , url('assets/images/feature-image.jpg')">
+                      <div>
+                        <p class="ion-no-margin">{{channel.title}}</p>
+                      </div>
+                    </div>
+                  </div>
+                </swiper-slide>
+              </swiper-container>
+            </ion-col>
+          </ion-row>
+        </div>
+
+        <!-- letter-section end -->
+
+        <!-- news section -->
+        <div *ngIf="item.list.length>0">
+          <ion-row class="news-section" *ngIf="item.categoryValue.name ==='News'">
+            <ion-col size="12" class="letter-header ion-no-padding">
+              <h3 class="title ion-no-margin">{{item.categoryValue.name}}</h3>
+              <!-- <p class="ion-no-margin">Show All</p> -->
+            </ion-col>
+            <ion-col size="12" class="ion-no-padding">
+              <swiper-container>
+                <swiper-slide *ngFor="let channel of item.list">
+                  <ion-card class="ion-no-margin" [routerLink]="['/content-detail/' ,channel.id]">
+                    <ion-row>
+                      <ion-col class="img-section ion-no-padding" size="5"
+                        style="background-image: url('{{imageUrl}}{{channel.feature_img}}') , url('assets/images/feature-image.jpg')">
+                      </ion-col>
+                      <ion-col class="details-section ion-no-padding" size="7">
+                        <div class="ion-no-margin">
+                          <p class="ion-no-margin">Latest</p>
+                          <span><img src="assets/icon/clock.svg" alt="" />{{channel.created_at.replace(' ', 'T') | date:
+                            "dd MMM,yyyy"}}</span>
+                        </div>
+                        <h6 class="ion-no-margin">{{channel.title}}</h6>
+                        <p class="ion-no-margin" innerHTML="{{channel.description}}"></p>
+                      </ion-col>
+                    </ion-row>
+                  </ion-card>
+                </swiper-slide>
+              </swiper-container>
+
+            </ion-col>
+          </ion-row>
+        </div>
+        <!-- news section end -->
+
+
+        <!-- <div id="skeleton" class="featureRow" *ngIf="item.list && !item.list.length>0">
+        <div class="itemInner">
+          <ion-label>
+            <h3><ion-skeleton-text class="skeltonText_h3" animated></ion-skeleton-text></h3>
+            <p><ion-skeleton-text  *ngFor="let skel of [1,2]" class="skeltonText_1" animated></ion-skeleton-text></p>
+          </ion-label>
+        </div>
+      </div> -->
+      </div>
+      <ion-row class="noContent" *ngIf="allChannels.content == 0">
+        <ion-col size="12">
+          <p class="ion-no-margin">
+            There is no Content :)
+          </p>
+        </ion-col>
+      </ion-row>
+    </div>
+
+    <!-- Template 2 -->
+
+    <div *ngIf="allChannels && allChannels.channel.template === 'Template 2'">
+      <div *ngFor="let item of finalChannelContentList">
+
+        <ion-row class="featureRow" *ngIf="item.list.length>0">
+          <ion-col>
+            <h3 class="title ion-no-margin">{{item.categoryValue.name}}</h3>
+            <swiper-container class="featureSlide" [slidesPerView]="2">
+              <swiper-slide *ngFor="let channel of item.list">
+                <ion-card [routerLink]="['/content-detail/' ,channel.id]"
+                  style="background-image: url('{{imageUrl}}{{channel.feature_img}}') , url('assets/images/feature-image.jpg')">
+                </ion-card>
+                <div>
+                  {{channel.title}}
+                </div>
+              </swiper-slide>
+            </swiper-container>
+          </ion-col>
+        </ion-row>
+      </div>
+      <ion-row class="noContent" *ngIf="allChannels.content == 0">
+        <ion-col size="12">
+          <p class="ion-no-margin">
+            There is no Content :)
+          </p>
+        </ion-col>
+      </ion-row>
+    </div>
+
+
+
+    <ion-row class="frame-skeleton" *ngIf="!allChannels">
+      <ion-col size="12">
+        <ion-skeleton-text class="skeltonText_1" animated style="width:40%"></ion-skeleton-text>
+      </ion-col>
+      <ion-col size="6" *ngFor="let col of [1,2,3,4,5,6]">
+        <ion-skeleton-text class="skeltonText_2" animated></ion-skeleton-text>
+        <ion-skeleton-text class="skeltonText_3" animated></ion-skeleton-text>
+      </ion-col>
+    </ion-row>
+  </div>
+</ion-content>
+
+<ion-footer class="ion-no-border">
+  <ion-row class="footer-section">
+    <ion-col>
+      <div class="footer-border"></div>
+    </ion-col>
+  </ion-row>
+</ion-footer>

@@ -1,0 +1,143 @@
+<ion-header>
+  <ion-row class="header-section">
+    <ion-col size="12">
+      <ion-back-button mode="ios" class="back-btn"></ion-back-button>
+    </ion-col>
+  </ion-row>
+</ion-header>
+
+<ion-content>
+
+  <ion-row>
+    <ion-col class="ion-no-padding" *ngIf="events">
+
+      <ion-row>
+        <ion-col class="event-img ion-no-padding"
+          style="background-image: url({{imageUrl}}{{events.feature_img}}), url('assets/images/feature-image.jpg')">
+          <div class="shade-section"></div>
+        </ion-col>
+      </ion-row>
+
+      <ion-row class="event-details">
+        <ion-col size="12" *ngIf="events" class="ion-no-padding">
+          <div class="event-title">
+            {{events.event_name}}
+          </div>
+    
+          <ion-row class="main-section">
+            <ion-col size="1.5" class="title-icon ion-no-padding">
+              <img src="assets/icon/event-color.svg" alt="" />
+            </ion-col>
+            <ion-col class="content-section ion-no-padding">
+              <h6 class="ion-no-margin">{{events.event_start_date | date: "EEEE"}}, {{events.event_start_date | date: "MMM
+                dd, YYYY"}}</h6>
+              <p class="ion-no-margin">{{events.event_start_date | date: "HH:mm"}}</p>
+            </ion-col>
+            <ion-col size="1" class="arrowicon ion-no-padding">
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+            </ion-col>
+          </ion-row>
+    
+          <ion-row class="main-section">
+            <ion-col size="1.5" class="title-icon ion-no-padding">
+              <img src="assets/icon/color-location.svg" alt="" />
+            </ion-col>
+            <ion-col class="content-section ion-no-padding">
+              <h6 class="ion-no-margin">Event Address</h6>
+              <p class="ion-no-margin">{{events.event_address}}</p>
+            </ion-col>
+            <ion-col size="1" class="arrowicon ion-no-padding">
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+            </ion-col>
+          </ion-row>
+
+          <ion-row class="main-section">
+            <ion-col size="1.5" class="title-icon ion-no-padding">
+              <img src="assets/icon/policy.svg" alt="" />
+            </ion-col>
+            <ion-col class="content-section ion-no-padding">
+              <h6 class="ion-no-margin">Event Details</h6>
+              <p class="ion-no-margin">{{events.event_details}}</p>
+            </ion-col>
+            <ion-col size="1" class="arrowicon ion-no-padding">
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+            </ion-col>
+          </ion-row>
+    
+          <!-- <ion-row class="main-section">
+            <ion-col size="1.5" class="title-icon ion-no-padding">
+              <img src="assets/icon/color-chat.svg" alt="" />
+            </ion-col>
+            <ion-col class="content-section ion-no-padding">
+              <h6 class="ion-no-margin">Event Chat</h6>
+              <p class="ion-no-margin">Chat available for group members</p>
+            </ion-col>
+            <ion-col size="1" class="arrowicon ion-no-padding">
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+            </ion-col>
+          </ion-row> -->
+    
+          <ion-row class="main-section">
+            <ion-col size="12" class="content-section">
+              <h6 class="ion-no-margin">Live Link</h6>
+              <p class="ion-no-margin link">
+                <a href="{{events.event_live_link}}" target="_blank">{{events.event_live_link}}</a>
+              </p>
+            </ion-col>
+          </ion-row>
+    
+          <!-- <ion-row class="main-section">
+            <ion-col size="12" class="content-section">
+              <h6 class="ion-no-margin">Website Link</h6>
+              <p class="ion-no-margin link">http://www.treequote.com</p>
+            </ion-col>
+          </ion-row> -->
+    
+          <ion-row class="add-calander-shade" (click)="eventsave()">
+            <ion-col size="1.5" class="title-icon ion-no-padding">
+              <img src="assets/icon/event-color.svg" alt="" />
+            </ion-col>
+            <ion-col class="add-calender ion-no-padding">
+              <h6 class="ion-no-margin">Add to calender</h6>
+            </ion-col>
+            <ion-col size="1" class="arrowicon ion-no-padding">
+              <ion-icon name="chevron-forward-outline"></ion-icon>
+            </ion-col>
+          </ion-row>
+    
+          <!-- <ion-row>
+            <ion-col class="sync-calender">
+              <p class="ion-no-margin">Sync event to my personal Calendar</p>
+            </ion-col>
+          </ion-row> -->
+        </ion-col>
+
+
+      </ion-row>
+    </ion-col>
+
+  
+
+    <ion-col size="12" class="ion-no-padding" *ngIf="events === null">
+      <ion-row>
+        <ion-col size="12" class="ion-no-padding">
+          <ion-skeleton-text [animated]="true" class="img-skeleton"></ion-skeleton-text>
+        </ion-col>
+        <ion-col size="12">
+          <ion-skeleton-text [animated]="true" class="title-skeleton"></ion-skeleton-text>
+          <ion-skeleton-text [animated]="true" class="title-skeleton"></ion-skeleton-text>
+          <ion-skeleton-text [animated]="true" class="description-skeleton"></ion-skeleton-text>
+        </ion-col>
+      </ion-row>
+    </ion-col>
+
+  </ion-row>
+</ion-content>
+
+<ion-footer class="ion-no-border">
+  <ion-row class="footer-section">
+    <ion-col>
+      <div class="footer-border"></div>
+    </ion-col>
+  </ion-row>
+</ion-footer>

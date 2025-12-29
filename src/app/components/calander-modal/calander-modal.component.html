@@ -1,0 +1,37 @@
+<ion-content>
+  <ion-row>
+    <ion-col size="12">
+      <ion-icon name="close" (click)="close()"></ion-icon>
+      <p class="title">Events</p>
+    </ion-col>
+    <ion-col size="12" class="calanderCol">
+      <ion-datetime
+        presentation="date"
+        size="cover"
+        mode="md"
+        (ionChange)="selectEvent($event)"
+        time="hide"
+      ></ion-datetime>
+    </ion-col>
+  </ion-row>
+
+  <ion-row *ngIf="filter.length > 0">
+    <ion-col class="eventCol">
+      <ion-card *ngFor="let event of filter">
+        <div  (click)="close()">
+          <!-- [routerLink]="[ '/events/', event.id]" -->
+          <h3>Event date:</h3>
+          <p>
+            {{ event.event_start_date.replace(' ', 'T') | date: "MMMM dd,yyyy hh:mm a" }} -
+            <br />{{ event.event_end_date.replace(' ', 'T') | date: "MMMM dd,yyyy hh:mm a" }}
+          </p>
+          <h3>Event Description:</h3>
+          <div
+            class="ion-no-margin description"
+            innerHTML="{{ event.event_details }}"
+          ></div>
+        </div>
+      </ion-card>
+    </ion-col>
+  </ion-row>
+</ion-content>

@@ -1,0 +1,79 @@
+<ion-header>
+  <app-header [headerName]="['Reset Password']"></app-header>
+</ion-header>
+
+<ion-content>
+  <ion-row class="form-row">
+    <ion-col size="12">
+      <div class="form-group">
+        <form [formGroup]="validations_form">
+          <ion-item>
+            <img src="assets/images/envelope.svg" class="envelope" alt="" />
+            <ion-input
+              type="number"
+              placeholder="OTP"
+              formControlName="otp"
+            ></ion-input>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.otp">
+              <div
+                class="error-message"
+                *ngIf="validations_form.get('otp').hasError(validation.type) && (validations_form.get('otp').dirty || validations_form.get('otp').touched)"
+              >
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+          <ion-item>
+            <img src="assets/images/key.svg" class="key" alt="" />
+            <ion-input
+              type="password"
+              placeholder="Password"
+              formControlName="password"
+            ></ion-input>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.password">
+              <div
+                class="error-message"
+                *ngIf="validations_form.get('password').hasError(validation.type) && (validations_form.get('password').dirty || validations_form.get('password').touched)"
+              >
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+          <ion-item>
+            <img src="assets/images/key.svg" class="key" alt="" />
+            <ion-input
+              type="password"
+              placeholder="Confirm Password"
+              formControlName="confirmPassword"
+            ></ion-input>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.confirmPassword">
+              <div
+                class="error-message"
+                *ngIf="validations_form.get('confirmPassword').hasError(validation.type) && (validations_form.get('confirmPassword').dirty || validations_form.get('confirmPassword').touched)"
+              >
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+        </form>
+      </div>
+    </ion-col>
+  </ion-row>
+</ion-content>
+<ion-footer class="ion-no-border">
+  <ion-row>
+    <ion-col>
+      <ion-button
+        [disabled]="!validations_form.valid"
+        (click)="onSubmit(validations_form.value)"
+        >Submit</ion-button>
+      <div class="footer-border"></div>
+    </ion-col>
+  </ion-row>
+</ion-footer>

@@ -1,0 +1,52 @@
+<!-- <ion-content>
+  <ion-row>
+    <ion-col size="12" class="thankdiv">Thank You !</ion-col>
+    <ion-col size="12" class="tickdiv">
+      <ion-icon name="checkmark-outline" class="tickicon"></ion-icon>
+    </ion-col>
+    <ion-col size="12" class="msgdiv">
+      Thank you for participating in our {{type==0 ? "quiz competition" : "survey"}}.
+    </ion-col>
+    <ion-col *ngIf="type==0" size="12" class="ion-text-center">
+      Your Correct Answer is (<span>{{correct}}</span>/<span>{{total}}</span>)
+    </ion-col>
+    <ion-col class="btndiv">
+      <button class="homebtn" (click)="gotoDashboard()">
+        GO TO HOME
+      </button>
+    </ion-col> 
+  </ion-row>
+</ion-content> -->
+
+<ion-content>
+  <ion-row>
+    <ion-col size="12" class="ion-no-padding">
+      <img src="assets/icon/price-frame.svg" alt=""/>
+    </ion-col>
+
+    <ion-col size="12" class="instruction-section">
+      <h5 class="ion-no-margin">Congratulations!!</h5>
+      <p class="ion-no-margin">You have earned silver star badge in this {{type==0 ? "quiz competition" : "survey"}}</p>
+      <h6 class="ion-no-margin" *ngIf="type==1">You have completed the Survey</h6>
+      <h6 class="ion-no-margin" *ngIf="type==0">You have completed the Quiz and Your Score is</h6>
+    </ion-col>
+
+    <ion-col *ngIf="type==0" size="12" class="ion-text-center">
+      <div class="pie" style="--p:{{(correct/total)*100}}">{{correct}}/{{total}}</div>
+    </ion-col>
+
+    <ion-col size="12" class="btn-section">
+      <ion-button (click)="gotoDashboard()">Continue</ion-button>
+      <h6 class="ion-no-margin">Check your all badges</h6>
+    </ion-col>
+  </ion-row>
+
+</ion-content>
+
+<ion-footer class="ion-no-border">
+  <ion-row class="footer-section">
+    <ion-col>
+      <div class="footer-border"></div>
+    </ion-col>
+  </ion-row>
+</ion-footer>

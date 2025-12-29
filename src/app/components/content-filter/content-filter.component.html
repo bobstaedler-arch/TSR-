@@ -1,0 +1,16 @@
+<ion-list *ngIf="filterList.length > 0">
+  <ion-item >
+    <ion-label>All Content</ion-label>
+    <ion-checkbox slot="end" [(ngModel)]="checkParent"
+      (click)="checkCheckbox()" mode="md"></ion-checkbox>
+  </ion-item>
+  <ion-item *ngFor="let filter of filterList">
+    <ion-label>{{filter.name}}</ion-label>
+    <ion-checkbox slot="end" mode="md" [(ngModel)]="filter.isItemChecked" (ionChange)="verifyEvent()">
+    </ion-checkbox>
+  </ion-item>
+  <div class="filter-modal-btn">
+    <ion-button (click)="closeModal(false)" class="cancel">Cancel</ion-button>
+    <ion-button (click)="closeModal(true)" class="save">Save</ion-button>
+  </div>
+</ion-list>

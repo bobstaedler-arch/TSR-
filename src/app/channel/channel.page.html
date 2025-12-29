@@ -1,0 +1,40 @@
+<ion-header>
+  <app-header></app-header>
+  <ion-col size="12">
+    <h3 class="title">All Channels</h3>
+  </ion-col>
+</ion-header>
+
+<ion-content>
+  <ion-row class="channelRow">
+    <ion-col size="12">
+      <ion-row *ngIf="channelData && channelData.length > 0">
+        <ion-col size="4" class="all-channels-holder" *ngFor="let channel of channelData">
+          <ion-card class="card1" [routerLink]="['/content/' , channel.id]"
+            style="background-image: url({{imageUrl}}{{channel?.bg_img}}), url('../../assets/images/feature-image.jpg')">
+            <div class="all-channels">
+              <!-- <img [src]="imageUrl+channel.img" class="channel-name" /> -->
+            </div>
+          </ion-card>
+          <div>{{channel.name}}</div>
+        </ion-col>
+      </ion-row>
+    </ion-col>
+
+    <ion-row class="skeleton-section" *ngIf="!channelData">
+      <ion-col size="4" *ngFor="let skel of [1,2,3,4,5,6,7,8,9]">
+        <ion-skeleton-text class="skeltonText_1" animated></ion-skeleton-text>
+        <ion-skeleton-text class="skeltonText" animated></ion-skeleton-text>
+      </ion-col>
+    </ion-row>
+  </ion-row>
+</ion-content>
+
+
+<ion-footer class="ion-no-border">
+  <ion-row class="footer-section">
+    <ion-col>
+      <div class="footer-border"></div>
+    </ion-col>
+  </ion-row>
+</ion-footer>

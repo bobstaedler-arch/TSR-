@@ -1,0 +1,169 @@
+<!-- <ion-header>
+  <ion-row>
+    <ion-col size="12" class="ion-no-padding">
+      <div class="back-btn">
+      </div>
+      <div class="title-section">
+        <h3 class="ion-no-margin" *ngIf="segment === 'News'">News</h3>
+        <h3 class="ion-no-margin" *ngIf="segment === 'Media'">Media</h3>
+        <h3 class="ion-no-margin" *ngIf="segment === 'Podcast'">Podcast</h3>
+      </div>
+    </ion-col>
+  </ion-row>
+</ion-header> -->
+
+<ion-content>
+  <ion-row class="customHeaderDasboard">
+    <ion-row class="header-section">
+      <ion-col size="2" class="profile-icon"> </ion-col>
+      <ion-col size="8" class="logo-icon">
+        <img src="assets/images/siliconvalley.png" alt=" " />
+      </ion-col>
+      <ion-col size="2" class="setting-img">
+        <!-- <img src="assets/icon/setting.svg" alt=" " /> -->
+      </ion-col>
+      <ion-col size="12" class="search-section">
+        <ion-searchbar
+          color="light"
+          class="custom customInput"
+          search-icon="“undefined”"
+          mode="ios"
+        ></ion-searchbar>
+      </ion-col>
+      <!-- <ion-col size="12" class="titleSection">
+        <h3 class="ion-no-margin" *ngIf="segment === 'News'">News</h3>
+        <h3 class="ion-no-margin" *ngIf="segment === 'Media'">Media</h3>
+        <h3 class="ion-no-margin" *ngIf="segment === 'Podcast'">Podcast</h3>
+      </ion-col> -->
+    </ion-row>
+  </ion-row>
+
+  <!-- <ion-row>
+    <ion-col size="12" class="search-section ion-no-padding">
+      <ion-searchbar color="light" class="custom" search-icon=“undefined” mode="ios"></ion-searchbar>
+    </ion-col>
+  </ion-row> -->
+
+  <ion-row class="frame-section">
+    <ion-col size="12">
+      <ion-segment value="News" (ionChange)="segmentChanged($event)" mode="ios">
+        <ion-segment-button value="News">
+          <ion-label>News</ion-label>
+        </ion-segment-button>
+        <ion-segment-button value="Media">
+          <ion-label>Media</ion-label>
+        </ion-segment-button>
+        <ion-segment-button value="Podcast">
+          <ion-label>Podcast</ion-label>
+        </ion-segment-button>
+      </ion-segment>
+    </ion-col>
+  </ion-row>
+
+  <ion-row class="main-section" *ngIf="newsData && segment === 'News' ">
+    <ion-col size="12" class="WhatsNew-header">
+      <h6 class="ion-no-margin">News</h6>
+      <!-- <p class="ion-no-margin">Show All</p> -->
+    </ion-col>
+    <ion-col size="6" class="news-section" *ngFor="let news of newsData.news">
+      <div
+        class="news-img"
+        [routerLink]="['/news-detail/', news.id]"
+        style="background-image: url('{{imageUrl}}{{news.img}}') , url('assets/images/feature-image.jpg')"
+      >
+        <!-- <ion-badge>Business</ion-badge> -->
+        <div class="bottom-content">
+          <p class="ion-no-margin" innerHTML="{{news.name}}"></p>
+        </div>
+      </div>
+    </ion-col>
+
+    <ion-col size="12" *ngIf="newsData.news == 0" class="dataNotFound">
+      <p class="ion-text-center ion-no-margin">There is no News :)</p>
+    </ion-col>
+  </ion-row>
+
+  <ion-row class="main-section" *ngIf="mediaData && segment === 'Media'">
+    <ion-col size="12" class="WhatsNew-header">
+      <h6 class="ion-no-margin">Media</h6>
+      <!-- <p class="ion-no-margin">Show All</p> -->
+    </ion-col>
+    <ion-col size="6" class="news-section" *ngFor="let media of mediaData.news">
+      <div
+        class="news-img"
+        [routerLink]="['/news-detail/', media.id]"
+        style="background-image: url('{{imageUrl}}{{media.img}}') , url('assets/images/feature-image.jpg')"
+      >
+        <!-- <ion-badge>Business</ion-badge> -->
+        <div class="bottom-content">
+          <p class="ion-no-margin" innerHTML="{{media.name}}"></p>
+        </div>
+      </div>
+    </ion-col>
+
+    <ion-col size="12" *ngIf="mediaData.news == 0" class="dataNotFound">
+      <p class="ion-text-center ion-no-margin">There is no Media :)</p>
+    </ion-col>
+  </ion-row>
+
+  <ion-row class="main-section" *ngIf="podcastData && segment === 'Podcast'">
+    <ion-col size="12" class="WhatsNew-header">
+      <h6 class="ion-no-margin">Latest Podcast Episodes</h6>
+      <!-- <p class="ion-no-margin">Show All</p> -->
+    </ion-col>
+    <ion-col
+      size="12"
+      class="podcast-section"
+      *ngFor="let podCastDetails of podcastData.podcast"
+    >
+      <ion-row>
+        <ion-col
+          size="4"
+          class="podcast-img"
+          style="background-image: url('{{imageUrl}}{{podCastDetails.img}}') , url('assets/images/feature-image.jpg')"
+        >
+          >
+          <!-- <img [src]="imageUrl+podCastDetails.img" /> -->
+        </ion-col>
+        <ion-col size="8" class="podcastcontent-section">
+          <h6 class="ion-no-margin">{{podCastDetails.name}}</h6>
+          <p
+            class="ion-no-margin"
+            innerHTML="{{podCastDetails.description}}"
+          ></p>
+        </ion-col>
+        <ion-col size="12" class="audio-dowanload">
+          <audio controls>
+            <source
+              src="{{imageUrl}}{{podCastDetails.audio_file}}"
+              [type]="'audio/'+podCastDetails.audio_file.split('.')[1]"
+            />
+            Your browser does not support the audio element.
+          </audio>
+        </ion-col>
+      </ion-row>
+    </ion-col>
+    <ion-col size="12" *ngIf="podcastData.podcast == 0" class="dataNotFound">
+      <p class="ion-text-center ion-no-margin">There is no Podcast :)</p>
+    </ion-col>
+  </ion-row>
+
+  <ion-row class="skeleton-section" *ngIf="!newsData">
+    <ion-col size="12">
+      <ion-skeleton-text
+        [animated]="true"
+        class="header-skeleton"
+        style="width: 40%"
+      ></ion-skeleton-text>
+    </ion-col>
+    <ion-col size="6" *ngFor="let col of [1,2,3,4,5,6]">
+      <ion-skeleton-text
+        [animated]="true"
+        class="content-skeleton"
+      ></ion-skeleton-text>
+    </ion-col>
+  </ion-row>
+</ion-content>
+<ion-footer class="ion-no-border footer-section">
+  <app-tabs></app-tabs>
+</ion-footer>

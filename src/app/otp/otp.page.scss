@@ -1,0 +1,90 @@
+ion-content {
+    --background: var(--ion-color-primary-contrast) !important;
+
+    .form-group {
+        text-align: center;
+    }
+
+    .form-row {
+        form {
+            position: relative;
+            padding: 35px 28px 0;
+
+            ion-item {
+                --border-width: 0;
+                --border-style: unset;
+                --background: var(--ion-color-primary-contrast);
+                --inner-padding-end: 0px;
+                --inner-padding-start: 0px;
+                --padding-start: 0;
+
+                img {
+                    position: absolute;
+                    left: 18px;
+                    top: 26px;
+                }
+
+                ion-input {
+                    --background: transparent;
+                    --padding-start: 50px;
+                    --padding-end: 25px;
+                    margin-top: 10px;
+                    --color: var(--ion-color-warning-contrast);
+                    font-weight: 500;
+                    font-family: var(--font--PM);
+                    --placeholder-color: var(--ion-color-warning-contrast);
+                    --placeholder-opacity: 0.4;
+                    height: 52px;
+                    border: 1px solid var(--ion-input-border);
+                    border-radius: 50px;
+                }
+            }
+
+        }
+    }
+}
+
+ion-footer {
+    padding: 0px 12px 15px;
+    text-align: center;
+    background-color:  var(--ion-color-primary-contrast);
+
+    ion-button {
+        width: 100%;
+        margin-top: 15px;
+        font-family: var(--font-IB);
+        font-style: normal;
+        font-size: 14px;
+        line-height: 17px;
+        text-align: center;
+        color: var(--ion-color-primary-contrast);
+        height: 41px;
+        --background: var(--ion-primary-color-3);
+        --border-radius: 10px;
+    }
+
+    p.signup {
+        font-family: var(--font-IR);
+        font-size: 14px;
+        line-height: 17px;
+        text-align: center;
+        color: #000000;
+        margin-top: 0;
+        margin-bottom: 18px;
+
+        span.highlight {
+            color: var(--ion-primary-color-3);
+        }
+    }
+
+    // .footer-border {
+    //     background: var(--ion-footer-border);
+    //     border-radius: 2.5px;
+    //     position: absolute;
+    //     bottom: 0;
+    //     width: 152px;
+    //     height: 5px;
+    //     left: 50%;
+    //     transform: translateX(-50%);
+    // }
+}

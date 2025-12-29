@@ -1,0 +1,64 @@
+<ion-header>
+  <app-header></app-header>
+</ion-header>
+
+<ion-content>
+  <ion-row class="channelRow">
+    <ion-col size="12">
+      <h3 class="title">Search for Content or Channel</h3>
+      <ion-searchbar
+        placeholder="Search for article..."
+        debounce="500"
+        (ionChange)="searchItems($event)"
+      ></ion-searchbar>
+      <div class="slider" *ngIf="filterList.length > 0">
+        <div>
+          <ion-chip
+            [ngClass]="{'activeChip': 'all'==activeCategory }"
+            (click)="filterContent('all')"
+          >
+            <ion-label>All</ion-label>
+          </ion-chip>
+        </div>
+        <div *ngFor="let filter of filterList">
+          <ion-chip
+            [ngClass]="{'activeChip': filter.value==activeCategory }"
+            (click)="filterContent(filter.value)"
+          >
+            <ion-label>{{filter.name}}</ion-label>
+          </ion-chip>
+        </div>
+      </div>
+    </ion-col>
+  </ion-row>
+
+  <ion-row class="content-row" *ngIf="finalList">
+    <ion-col size="6" *ngFor="let explore of finalList">
+      <ion-card
+        [routerLink]="['/content-detail/' , explore.id]"
+        style="background-image: url('{{imageUrl}}{{explore.feature_img}}') , url('assets/images/feature-image.jpg')"
+        >
+        <ion-card-content>
+          <ion-button
+            mode="ios"
+            class="announcement-btn"
+            [style.--background]="getBgColor(explore.categoryValue.name)"
+            >{{explore.categoryValue.name}}</ion-button
+          >
+          <h3>{{explore.name}}</h3>
+        </ion-card-content>
+      </ion-card>
+    </ion-col>
+  </ion-row>
+  <div id="skeleton" class="featureRow" *ngIf="!finalList">
+    <div class="itemInner">
+      <ion-label>        
+        <p><ion-skeleton-text  *ngFor="let skel of [1,2,3,4,5,6,7,8]" class="skeltonText_1" animated></ion-skeleton-text></p>
+      </ion-label>
+    </div>
+  </div>
+</ion-content>
+
+<!-- <ion-footer class="ion-no-border"> -->
+  <app-tabs></app-tabs>
+<!-- </ion-footer> -->

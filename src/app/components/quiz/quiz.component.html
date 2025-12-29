@@ -1,0 +1,61 @@
+<ion-row class="mainquiz" *ngIf="!isLoading && !alreadySubmitted" mode="md">
+
+  <ion-col size="12" class="closebtndiv">
+    <ion-icon name="close-outline" class="closebtn" (click)="modaldismiss()"></ion-icon>
+  </ion-col>
+
+  <ion-col size="12" class="questionheading">
+    Question <span>{{index+1}}</span><span class="maxquestion">/</span><span class="maxquestion">{{quiz.length}}</span>
+  </ion-col>
+
+  <ion-col size="12" class="progressbar">
+    <ion-progress-bar [value]="progress"></ion-progress-bar>
+  </ion-col>
+
+  <ion-col size="12" class="bottonpart">
+    <ion-row>
+      <ion-col size="12" class="question question-instruction">
+        All the questions in th Quiz/Survay are related to the article you just read.
+      </ion-col>
+      <ion-col size="12" class="question ion-no-padding">
+        {{index+1}}.&nbsp;{{quiz[index].name}}
+      </ion-col>
+
+    </ion-row>
+  </ion-col>
+
+  <ion-col size="12" class="ion-no-padding">
+
+    <ion-row class="select-question">
+      <ion-col size="12" class="questioncontent ion-no-padding">
+        <ion-list *ngIf="quiz.length>0 && quiz[index].answers.length>0">
+          <ion-radio-group [(ngModel)]="answerValue" (ionChange)='setAnswer()'>
+            <ion-item class="Ansoption" *ngFor="let option of quiz[index].answers">
+              <ion-label>{{option.name}}</ion-label>
+              <ion-radio slot="start" [value]="option.id"></ion-radio>
+            </ion-item>
+          </ion-radio-group>
+        </ion-list>
+      </ion-col>
+      <ion-col size="12" class="next-btn ion-no-padding">
+        <button class="Nextbtn Cancelbtn" (click)="modaldismiss()">Cancel</button>
+        <button [disabled]="(payloadAnswer.length<(index+1))" class="Nextbtn" (click)="next()">Next</button>
+      </ion-col>
+    </ion-row>
+  </ion-col>
+</ion-row>
+
+<ion-row class="mainquiz loader" *ngIf="isLoading">
+  <ion-spinner name="lines"></ion-spinner>
+</ion-row>
+
+<ion-row class="mainquiz loader" *ngIf="!isLoading && alreadySubmitted">
+  <ion-col size="12" class="Checkmark">
+    <ion-icon name="checkmark-outline" class="Checkicon"></ion-icon>
+  </ion-col>
+  <p class="attempSurvey">You have already attempted this Quiz/Survay.</p>
+</ion-row>
+
+<ion-footer>
+  <div class="footer-border"></div>
+</ion-footer>

@@ -1,0 +1,9 @@
+<ion-toolbar>
+  <ion-buttons slot="start" *ngIf="!headerName">
+    <ion-back-button mode="ios" class="back-btn"></ion-back-button>
+  </ion-buttons>
+  <ion-buttons *ngIf="headerName" slot="start">
+    <ion-back-button mode="ios" text="" class="text-btn"></ion-back-button>
+    <h3 class="header-title">{{ headerName }}</h3>
+  </ion-buttons>
+</ion-toolbar>
