@@ -7,11 +7,9 @@ export const environment = {
 };
 export const version = 2.7;
 
-// const serverUrl = 'https://svsynergy.com/admin/api';
-// export const imageUrl = 'https://svsynergy.com/admin/public/upload/item/'
 
-const serverUrl = 'http://127.0.0.1:8000/api';
-export const imageUrl = 'http://127.0.0.1:8000/public/upload/item/';
+const serverUrl = 'https://dashboard.svsynergy.com/api';
+export const imageUrl = 'https://dashboard.svsynergy.com/upload/item'
 
 export const register = `${serverUrl}/register`;
 export const login = `${serverUrl}/login`;

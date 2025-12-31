@@ -3,8 +3,8 @@ export const environment = {
 };
 export const version = 2.7;
 
-const serverUrl = 'https://svsynergy.com/admin/api';
-export const imageUrl = 'https://svsynergy.com/admin/public/upload/item/'
+const serverUrl = 'https://dashboard.svsynergy.com/api';
+export const imageUrl = 'https://dashboard.svsynergy.com/upload/item'
 
 export const register = `${serverUrl}/register`;
 export const login = `${serverUrl}/login`;

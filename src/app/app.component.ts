@@ -38,7 +38,7 @@ export class AppComponent {
 
     this.authenticationService.authenticationState.subscribe((state) => {
       if (state) {
-        this.router.navigate(['/ocean-channels'], { replaceUrl: true });
+        this.router.navigate(['/dashboard'], { replaceUrl: true });
       } else if (state === false) {
         this.router.navigate(['/login'], { replaceUrl: true });
       }
