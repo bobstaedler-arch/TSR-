@@ -1,0 +1,202 @@
+ion-content {
+    --padding-bottom:0px;
+    ion-row.headerRow {
+        background-image: url(../../assets/images/about-banner.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 100vh;
+
+
+            .sign-header {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                text-align: center;
+
+                div {
+
+                    h3 {
+                        font-family: var(--font-SM);
+                        font-style: normal;
+                        font-size: 24px;
+                        line-height: 32px;
+                        text-align: center;
+                        color: var(--ion-color-secondary-contrast);
+                        padding-top: 20px;
+                    }
+
+                    p {
+                        color: var(--ion-color-secondary-contrast);
+                        font-size: 14px;
+                        line-height: 22px;
+                        padding: 10px 66px;
+                    }
+                }
+    
+
+
+        }
+    }
+
+    .form-row {
+        position: absolute;
+        left: 0%;
+        right: 0%;
+        top: 210px;
+
+        .form-group {
+            text-align: center;
+
+            form {
+                position: relative;
+                padding: 10px 15px;
+
+                .lable {
+                    display: flex;
+                    text-align: start;
+                    font-size: 14px;
+                    line-height: 20px;
+                    color: var(--ion-login-primary);
+                    font-family: var(--font-SM);
+                    padding-bottom: 6px;
+                    padding-top: 20px;
+
+                    span {
+                        color: var(--ion-login-secondary);
+                    }
+                }
+
+                ion-item {
+                    --border-width: 0;
+                    --border-style: unset;
+                    --background: transparent;
+                    --inner-padding-end: 0px;
+                    --inner-padding-start: 0px;
+                    --padding-start: 0;
+
+                    img.envelope {
+                        position: absolute;
+                        left: 18px;
+                        z-index: 999;
+                    }
+
+                    img.key {
+                        position: absolute;
+                        left: 18px;
+                        z-index: 999;
+                    }
+
+                    ion-input {
+                        --background: var(--ion-color-primary-contrast);
+                        --padding-start: 50px;
+                        --padding-end: 25px;
+                        --color: var(--ion-color-warning-contrast);
+                        font-weight: 500;
+                        font-family: var(--font--PM);
+                        --placeholder-color: var(--ion-color-warning-contrast);
+                        --placeholder-opacity: 0.4;
+                        height: 52px;
+                        border-radius: 8px;
+                        border: 1px solid var(--ion-secondary-color)
+                    }
+                }
+
+                p.forget {
+                    text-align: right;
+                    font-family: var(--font-SM);
+                    font-size: 14px;
+                    line-height: 20px;
+                    text-align: right;
+                    color: var(--ion-forget-color);
+                }
+            }
+        }
+    }
+}
+
+ion-checkbox {
+    --size: 22px;
+    --background-checked: #009CCB;
+    margin-inline: 0px 10px;
+
+}
+
+.check-box {
+    ion-label {
+        font-size: 14px;
+        line-height: 20px;
+        font-family: var(--font-SM);
+    }
+}
+
+ion-checkbox::part(container) {
+    border-radius: 6px;
+    border: 2px solid #009CCB;
+}
+
+
+
+ion-footer {
+    padding: 54px 12px 15px;
+    background-image: url(../../assets/images/Gradient.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+ion-button {
+    width: 100%;
+    margin-top: 15px;
+    font-style: normal;
+    font-size: 14px;
+    line-height: 17px;
+    text-align: center;
+    color: var(--ion-color-primary-contrast);
+    height: 41px;
+    --background: var(--ion-primary-color-3);
+    --background-activated: #009CCB;
+    --border-radius: 10px;
+}
+
+.bottom-btn {
+    padding: 0px 16px 8px;
+}
+
+p.signup {
+    font-size: 14px;
+    line-height: 17px;
+    text-align: center;
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 18px;
+    padding-top: 2px;
+    font-family: var(--font-SM);
+
+    span.highlight {
+        color: var(--ion-primary-color-3);
+        font-family: var(--font-SB);
+    }
+}
+
+.forgot-password {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+// .footer-border {
+//     background: var(--ion-input-color);
+//     border-radius: 2.5px;
+//     position: absolute;
+//     bottom: 10px;
+//     width: 134px;
+//     height: 5px;
+//     left: 50%;
+//     transform: translateX(-50%);
+// }
+.loginLogo{
+    height: 75px;
+    border-radius: 10px;
+}

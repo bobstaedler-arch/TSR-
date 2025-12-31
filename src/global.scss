@@ -1,0 +1,258 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Put style rules here that you want to apply globally. These styles are for
+ * the entire app and not just one component. Additionally, this file can be
+ * used as an entry point to import other CSS/Sass files to be included in the
+ * output CSS.
+ * For more information on global stylesheets, visit the documentation:
+ * https://ionicframework.com/docs/layout/global-stylesheets
+ */
+
+/* Core CSS required for Ionic components to work properly */
+@import "~@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "~@ionic/angular/css/normalize.css";
+@import "~@ionic/angular/css/structure.css";
+@import "~@ionic/angular/css/typography.css";
+@import "~@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "~@ionic/angular/css/padding.css";
+@import "~@ionic/angular/css/float-elements.css";
+@import "~@ionic/angular/css/text-alignment.css";
+@import "~@ionic/angular/css/text-transformation.css";
+@import "~@ionic/angular/css/flex-utils.css";
+
+* {
+  font-family: var(--font-SR);
+}
+
+ion-slides.featureSlide {
+  .swiper-pagination {
+    position: unset !important;
+
+    .swiper-pagination-bullet {
+      background: var(--swiper-pagination-dots);
+    }
+
+    .swiper-pagination-bullet-active {
+      background: var(--bullet-background-active);
+    }
+  }
+}
+
+.FilterModal {
+  --width: 90%;
+  --height: 500px;
+  --border-radius: 10px;
+  --background: var(--concrete);
+}
+
+ion-content {
+  --background: var(--ion-color-primary-contrast);
+  --padding-bottom: 100px;
+}
+
+.p-multiselect {
+  margin-top: 10px;
+  --color: var(--ion-color-warning-contrast);
+  font-weight: 500;
+  font-family: var(--font--PM);
+  height: 52px;
+  border: 1px solid var(--ion-input-border);
+  border-radius: 50px !important;
+  width: 100%;
+  padding-left: 50px;
+  padding-right: 25px;
+}
+
+.inputHelpText {
+  .error-message {
+    color: var(--ion-color-danger);
+    text-align: left;
+    font-size: 13px;
+    padding-top: 5px;
+  }
+}
+
+ion-icon.eyeBtn {
+  position: absolute;
+  z-index: 9999;
+  right: 11px;
+  top: 27px;
+}
+
+ion-toast.errorToaster {
+  font-family: var(--font-PR);
+  color: var(--white);
+  font-size: 13px;
+  --background: var(--amaranth);
+}
+
+ion-toast.successToaster {
+  --background: var(--mantis);
+}
+
+ion-toolbar {
+  --border-width: 0px !important;
+}
+
+ion-searchbar {
+  .searchbar-input-container {
+    input.searchbar-input {
+      background: #ffff;
+      border: 1px solid #eeeeee;
+      // --border-radius: 50px;
+    }
+  }
+}
+
+// ion-button.about-btn {
+//     height: 39px !important;
+//     width: auto !important;
+// }
+
+// ion-button.event-btn {
+//     height: 39px !important;
+//     width: auto !important;
+// }
+
+.url {
+  color: blue;
+}
+
+// ion-modal.quiz-modal {
+//     --height: 90%;
+//     --width: 90%;
+//     --border-radius: 15px;
+//     --background-color: #999999;
+// }
+
+span.action-sheet-button-inner.sc-ion-action-sheet-ios {
+  color: var(--ion-primary-color-3);
+}
+
+.footer-section {
+  background: transparent;
+  position: absolute;
+  bottom: 0;
+}
+
+.custom {
+  .searchbar-input-container {
+    height: 40px !important;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.12);
+    border-radius: 10px;
+
+    .searchbar-input {
+      padding-inline-start: 40px !important;
+    }
+
+    .searchbar-search-icon {
+      background-image: url("./assets/icon/search.svg") !important;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: auto;
+      padding-left: 15px;
+    }
+  }
+}
+
+.customInput {
+  height: 45px !important;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.12);
+  border-radius: 20px;
+  .searchbar-input-container {
+      .searchbar-input {
+          background: rgb(255, 255, 255, 0.2) !important;
+          border: 1px solid rgb(255, 255, 255, 0.2) !important;
+          border-radius: 20px;
+          color: #fff;
+    }
+  }
+}
+
+ion-datetime {
+  --ion-color-primary: #009ccb;
+}
+.iosmode {
+  padding-top: 40px;
+}
+.catTitle {
+  font-size: 20px;
+}
+
+ion-header {
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.12);
+  h6 {
+    background-color: var(--ion-color-primary-contrast);
+    font-size: 22px;
+    line-height: 32px;
+    font-family: var(--font-SSB);
+    padding: 20px 16px;
+  }
+}
+.bottom-content {
+  p {
+    p {
+      margin: 0px;
+    }
+    h1 {
+      margin: 0px;
+      font-size: 12px;
+      line-height: 16px;
+    }
+    h2 {
+      margin: 0px;
+      font-size: 12px;
+      line-height: 16px;
+    }
+    h3 {
+      margin: 0px;
+      font-size: 12px;
+      line-height: 16px;
+    }
+    h4 {
+      margin: 0px;
+      font-size: 12px;
+      line-height: 16px;
+    }
+    h5 {
+      margin: 0px;
+      font-size: 12px;
+      line-height: 16px;
+    }
+    h6 {
+      margin: 0px;
+      font-size: 12px;
+      line-height: 16px;
+    }
+    a {
+      margin: 0px;
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--ion-color-primary-contrast);
+      text-decoration: none;
+    }
+  }
+}
+.details-section {
+  p {
+    p {
+      margin: 0px;
+      a {
+        color: #000000;
+      }
+    }
+  }
+}
+.podcastcontent-section {
+  p {
+    p {
+      margin: 0px;
+      padding-top: 5px;
+    }
+  }
+}

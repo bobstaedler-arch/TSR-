@@ -1,0 +1,148 @@
+ion-header{
+    background-image: url(../../assets/images/event-header.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    div{
+        padding:82px 10px 10px;
+        p{
+            font-size: 22px;
+            line-height: 32px;
+            text-align: center;
+            color:var(--ion-color-primary-contrast);
+            font-family: var(--font-SSB);
+        }
+    }
+}
+.calanderCol {
+    ion-col {
+        padding-top: 25px;
+    }
+}
+
+.event-details {
+    ion-col {
+        ion-card {
+            div {
+                background-position: center;
+                background-size: cover;
+                background-repeat: no-repeat;
+
+                div {
+                    background: rgba(0, 0, 0, 0.4);
+
+                    img {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        margin-left: auto;
+                        margin-right: 10px;
+                        padding: 10px 10px 13px;
+                    }
+
+                    p {
+                        font-size: 22px;
+                        line-height: 22px;
+                        font-family: var(--font-SSB);
+                        color: var(--ion-color-primary-contrast);
+                        text-align: center;
+                        padding-bottom: 45px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.event-details-bottom {
+    padding: 5px 10px;
+
+    ion-col {
+        h6 {
+            font-size: 16px;
+            line-height: 24px;
+            font-family: var(--font-SSB);
+        }
+    }
+}
+.event-date-section{
+    p {
+        display: flex;
+        align-items: center;
+        font-size: 12px;
+        line-height: 12px;
+        img {
+            padding-right: 5px;
+        }
+    }
+}
+.event-description{
+    p{
+        font-size: 12px;
+        line-height: 12px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+    }
+}
+.calender-custom {
+    .calendar-day {
+        background-color: red !important;
+        color: green !important;
+    }
+}
+.no-event{
+    ion-col{
+        text-align: center;
+        p{
+            font-size: 18px;
+            line-height: 22px;
+            font-family: var(--font-SSB);
+        }
+    }
+}
+.event-skeleton{
+    padding:24px 16px;
+}
+.upper-skeleton{
+    height:120px;
+    border-radius: 10px 10px 0px 0px;
+}
+.lower-skeleton{
+    height:50px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.frame-section {
+  padding-top: 200px;
+}
+ion-content {
+  --background: url(../../assets/images/GradientDaboard.png) no-repeat
+    center/cover fixed;
+}
+.customHeaderDasboard {
+  position: fixed;
+  z-index: 9;
+  padding-top: 40px;
+  backdrop-filter: blur(10px); /* blur the background */
+  -webkit-backdrop-filter: blur(10px);
+}
+.whiteColor {
+  color: #fff !important;
+}
+.darkcolor {
+  color: #0a2342 !important;
+}
+.titleSection {
+  h3 {
+    color: var(--ion-color-secondary-contrast);
+    font-family: var(--font-SSB);
+    font-style: normal;
+    font-size: 24px;
+    line-height: 29px;
+    padding: 0px 10px 10px;
+    text-align: center;
+  }
+}

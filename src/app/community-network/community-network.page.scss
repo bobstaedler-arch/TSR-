@@ -1,0 +1,254 @@
+.header-section {
+    background: transparent;
+    position: absolute;
+    top: 0px;
+  
+    ion-col {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      // position: fixed;
+      padding: 45px 14px
+    }
+  
+    ion-back-button.back-btn {
+      font-family: var(--font-IR);
+      font-style: normal;
+      font-size: 16px;
+      line-height: 19px;
+      color: var(--ion-color-primary-contrast);
+      // color:black;
+      --icon-padding-end: 10px;
+      --icon-font-size: 19px;
+      --icon-padding-start: 0px;
+    }
+    
+   
+  }
+  
+  // ion-header {
+  //   background: url("../../assets/images/header-back.jpg");
+  //   background-size: cover;
+  
+  //   ion-toolbar {
+  //     --background: linear-gradient(
+  //       180deg,
+  //       #28303f 0%,
+  //       rgba(45, 67, 121, 0) 100%
+  //     );
+  //     padding-top: 43px;
+  //     padding-bottom: 28px;
+  
+  //     ion-back-button {
+  //       color: #ffffff;
+  //       --icon-padding-end: 15px;
+  //       --icon-font-size: 19px;
+  //       --icon-padding-start: 11px;
+  //     }
+  //   }
+  // }
+  
+  .content-img {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+  .shade-section{
+    padding-top: 152px;
+    background: rgba(0, 0, 0, 0.4);
+  }
+  .content-details {
+    background-color: var(--ion-color-primary-contrast);
+    position: relative;
+    bottom: 20px;
+    border-radius: 20px 20px 0px 0px;
+    padding: 20px 16px 0px;
+  
+    ion-col {
+      h6 {
+        font-size: 24px;
+        line-height: 34px;
+        font-family: var(--font-SSB);
+      }
+  
+      div {
+        font-size: 16px;
+        line-height: 24px;
+  
+        p {
+          margin: 0px;
+        }
+      }
+    }
+  
+    .leadrnmore {
+      padding-top: 44px;
+  
+      ion-button {
+        height: 44px;
+        width: 100%;
+        --background: #7F4F95;
+        --background-activated: #7F4F95;
+        font-size: 18px;
+        line-height: 24px;
+        font-family: var(--font-SSB);
+      }
+    }
+  
+    .sync-calender {
+      text-align: center;
+  
+      p {
+        color: #7F4F95;
+        font-size: 16px;
+        line-height: 24px;
+        font-family: var(--font-SM);
+      }
+    }
+  }
+  
+  
+  
+  ion-footer {
+    background: transparent;
+  }
+  
+  .footer-section {
+    position: absolute;
+    width: 100%;
+    height: 98px;
+    left: 0px;
+    bottom: 0px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #FFFFFF 100%);
+  }
+  
+  // .footer-border {
+  //   background: var(--ion-input-color);
+  //   border-radius: 2.5px;
+  //   position: absolute;
+  //   bottom: 10px;
+  //   width: 134px;
+  //   height: 5px;
+  //   left: 50%;
+  //   transform: translateX(-50%);
+  // }
+  
+  ion-content {
+    #skeleton.itemList {
+      // border: 1px solid var(--zorba);
+      border-radius: 7px;
+      float: left;
+      overflow: hidden;
+      width: 100%;
+      padding: 0;
+  
+      .itemInner {
+        width: 100%;
+        padding: 16px 12px;
+  
+        .skeltonText_1 {
+          height: 100px;
+          margin: 10px 0 0;
+        }
+  
+        .skeltonText_2 {
+          width: 40%;
+          margin: 10px 0 0;
+          height: 30px;
+        }
+  
+        .skeltonText_3 {
+          width: 100%;
+          margin: 10px 0 0;
+          height: 15px;
+        }
+      }
+    }
+  }
+  
+  .videos-row {
+    margin-top: 10px;
+  }
+  
+  .card-back {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 28px;
+  
+    .card-overlay {
+      border-radius: 28px;
+      height: 150px;
+      background: hsl(242deg 2% 47% / 40%);
+  
+      ion-icon {
+        color: #ffffff;
+        font-size: 45px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+  
+    }
+  
+    .card-overlay-image {
+      border-radius: 28px;
+      height: 150px;
+    }
+  }
+  
+  .btnmodel {
+    --background: #7F4F95 !important;
+    --background-activated: #7F4F95;
+    text-transform: capitalize;
+    height: 45px;
+    width: 100%;
+  }
+  
+  .question-model {
+    background-color: var(--ion-color-light);
+    border-radius: 10px;
+    padding: 15px;
+  
+    h4 {
+      font-size: 18px;
+      font-family: var(--font-IM);
+      padding: 10px 0px 10px 0px;
+      color: #7F4F95;
+  
+    }
+  
+    .question {
+      padding: 10px 0px 10px 0px;
+  
+    }
+  }
+  
+  ion-badge {
+    --background: var(--ion-color-quiz-secondary);
+    --color: var(--ion-color-success-contrast);
+    --padding-end: 20px;
+    --padding-start: 20px;
+  }
+  
+  .hrline {
+    border-bottom: 1px solid var(--ion-color-medium);
+  }
+  
+  .attempmsg {
+    font-size: 16px;
+    font-family: var(--font-IEB);
+    color: var(--ion-register-text);
+  }
+  
+  .description {
+    font-size: 16px;
+    line-height: 18px;
+    color: #949494;
+  }
+  .pdfSection{
+    img{
+      height:70px;
+    }
+  }

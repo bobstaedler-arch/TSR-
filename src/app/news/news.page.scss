@@ -1,0 +1,225 @@
+ion-header {
+    background-image: url(../../assets/images/channer-header.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    ion-col {
+        background: rgba(0, 0, 0, 0.1);
+        padding: 40px 10px 10px;
+
+        .back-btn {
+            padding-bottom: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: start;
+
+            ion-back-button {
+                color: var(--ion-color-secondary-contrast);
+                font-size: 14px;
+            }
+        }
+
+        .title-section {
+            h3 {
+                font-family: var(--font-SSB);
+                font-style: normal;
+                font-size: 24px;
+                line-height: 29px;
+                color: var(--ion-color-secondary-contrast);
+                float: left;
+            }
+        }
+    }
+}
+
+ion-segment-button {
+    --indicator-color: #0a2342;
+}
+
+ion-segment-button.ios {
+    --color: #0a2342;
+    --color-checked: #fff;
+}
+
+.main-section {
+    padding: 5px;
+}
+
+.WhatsNew-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 10px 5px;
+
+    h6 {
+        font-size: 18px !important;
+        line-height: 22px;
+        font-family: var(--font-SSB) !important;
+        color: #343A40;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 14px;
+        font-family: var(--font-SM);
+        color: #7EAF00;
+    }
+}
+
+.news-section {
+    padding: 5px;
+}
+
+.news-img {
+    border-radius: 10px 10px 0px 0px;
+    padding-top: 115px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    ion-badge {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        background-color: #7EAF00;
+    }
+}
+
+.bottom-content {
+    background: rgba(0, 156, 203, 0.55);
+    padding: 10px;
+    overflow: hidden;
+    height: 78px;
+
+    p {
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        color: var(--ion-color-secondary-contrast);
+        font-size: 12px;
+        line-height: 16px;
+    }
+}
+
+.skeleton-section {
+    padding: 5px;
+}
+
+.header-skeleton {
+    height: 30px;
+}
+
+.content-skeleton {
+    height: 180px;
+}
+
+
+.podcast-section {
+    margin-top: 5px;
+
+    ion-row {
+        padding: 10px;
+        background-color: #009CCB;
+        border-radius: 6px;
+    }
+}
+
+.podcast-img {
+    border-radius: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    // img {
+    // }
+}
+.podcastcontent-section {
+    padding:0px 5px;
+    color: #ffffff;
+
+    h6 {
+        font-size: 16px;
+        line-height: 19px;
+        font-weight: 700;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    p {
+        font-size: 11px;
+        line-height: 13px;
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+
+.audio-dowanload {
+    audio {
+        width: 100%;
+    }
+}
+
+.audio-dowanload audio::-webkit-media-controls-panel {
+    background-color: #009CCB;
+    --border: 3px solid #009CCB;
+    border-radius: 30px;
+}
+
+audio::-webkit-media-controls-play-button {
+    background-color: rgba(126, 175, 0, 1);
+    border-radius: 50%;
+}
+
+audio::-webkit-media-controls-play-button:hover {
+    background-color: rgba(126, 175, 0, 1);
+}
+
+.dataNotFound{
+    padding:20px 10px;
+    p{
+        font-size: 16px;
+        line-height: 20px;
+        font-family: var(--font-SSB);
+        color: #343A40;
+    }
+}
+
+.frame-section{
+    padding-top: 235px;
+}
+ion-content {
+  --background: url(../../assets/images/GradientDaboard.png) no-repeat
+    center/cover fixed;
+}
+.customHeaderDasboard {
+  position: fixed;
+  z-index: 9;
+  padding-top: 40px;
+  backdrop-filter: blur(10px); /* blur the background */
+  -webkit-backdrop-filter: blur(10px);
+}
+.whiteColor {
+  color: #fff !important;
+}
+.darkcolor {
+  color: #0a2342 !important;
+}
+.titleSection {
+  h3 {
+    color: var(--ion-color-secondary-contrast);
+    font-family: var(--font-SSB);
+    font-style: normal;
+    font-size: 24px;
+    line-height: 29px;
+    padding: 0px 10px 10px;
+    text-align: center;
+  }
+}

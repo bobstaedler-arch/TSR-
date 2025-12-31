@@ -1,0 +1,31 @@
+ion-toolbar {
+    --background: transparent;
+    padding-top: 15px;
+
+    ion-back-button.back-btn {
+        font-family: var(--font-IR);
+        font-style: normal;
+        font-size: 16px;
+        line-height: 19px;
+        color: #2D4379;
+        --icon-padding-end: 15px;
+        --icon-font-size: 19px;
+        --icon-padding-start: 11px;
+    }
+
+    ion-back-button.text-btn {
+        line-height: 29px;
+        color: #0D253C;
+        --icon-padding-end: 15px;
+        --icon-font-size: 19px;
+        --icon-padding-start: 11px;
+    }
+
+    h3 {
+        font-family: var(--font-IB);
+        font-style: normal;
+        font-size: 24px;
+        line-height: 29px;
+        color: #0D253C;
+    }
+}

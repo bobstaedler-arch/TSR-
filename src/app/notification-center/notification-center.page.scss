@@ -1,0 +1,153 @@
+
+.notification-section {
+    // background-image:url(../../assets/images/shade-background.png);
+    // background-position:center;
+    // background-repeat: no-repeat;
+    // background-size: cover;
+    // padding: 10px 16px 16px;
+    padding-top: 230px;
+
+    ion-col {
+        margin-bottom: 8px;
+    }
+}
+
+.message-card {
+    background: #FFFFFF;
+    box-shadow: 0px 1.86589px 10px rgba(80, 80, 80, 0.16);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.notification-message {
+    p {
+        margin: 0px;
+        img{
+            height:100px;
+            width:auto;
+        }
+    }
+}
+
+.name-section {
+    font-family: var(--font-SSB);
+}
+
+.time {
+    font-size: 12px;
+    line-height: 12px;
+    color: var(--ion-input-secondary);
+}
+
+.read-more {
+    font-size: 16px;
+    line-height: 24px;
+    font-family: var(--font-SSB);
+    color: var(--ion-secondary-color-text) !important;
+}
+
+.btn-section {
+    width: 100%;
+    font-size: 18px;
+    line-height: 24px;
+    color: #009CCB;
+    font-family: var(--font-SSB);
+    --background: rgba(127, 79, 149, 0.2);;
+    --background-activated: rgba(127, 79, 149, 0.2);;
+    box-shadow: 1px solid rgba(127, 79, 149, 0.2);;
+    text-transform: capitalize;
+}
+
+.no-notification{
+    text-align: center;
+    p{
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 900;
+    }
+}
+
+.upper-skeleton{
+    height:80px;
+    border-radius: 10px 10px 0px 0px;
+}
+.lower-skeleton{
+    height:10px;
+    border-radius: 0px 0px 10px 10px;
+}
+// .message-section {
+//     padding:16px 16px 0px;
+//     h6 {
+//         font-size: 18px;
+//         line-height: 22px;
+//         color: var(--ion-input-color);
+//         padding-bottom: 10px;
+//         font-family: var(--font-SM);
+//     }
+// }
+
+// .img-section {
+//     img {
+//         border-radius: 50%;
+//         height: 36px;
+//         width: 36px;
+//     }
+// }
+
+
+// .outer-champion{
+//     display: flex;
+//     align-items: center;
+//     font-size: 14px;
+//     line-height: 20px;
+//     font-family: var(--font-SM);
+//     color:var(--ion-secondary-color-text);
+//     img{
+//         padding-right:5px;
+//     }
+// }
+// .details-section {
+//     p {
+//         font-size: 16px;
+//         line-height: 22px;
+//         color: var(--ion-login-primary);
+//         overflow: hidden;
+//         text-overflow: ellipsis;
+//         display: -webkit-box;
+//         -webkit-line-clamp: 3; /* number of lines to show */
+//         -webkit-box-orient: vertical;
+//         span{
+//             font-size: 16px;
+//         }
+//     }  
+// }
+
+
+ion-content {
+  --background: url(../../assets/images/GradientDaboard.png) no-repeat
+    center/cover fixed;
+}
+.customHeaderDasboard {
+  position: fixed;
+  z-index: 9;
+  padding-top: 40px;
+  backdrop-filter: blur(10px); /* blur the background */
+  -webkit-backdrop-filter: blur(10px);
+}
+.whiteColor {
+  color: #fff !important;
+}
+.darkcolor {
+  color: #0a2342 !important;
+}
+.titleSection {
+  h3 {
+    color: var(--ion-color-secondary-contrast);
+    font-family: var(--font-SSB);
+    font-style: normal;
+    font-size: 24px;
+    line-height: 29px;
+    padding: 0px 10px 10px;
+    text-align: center;
+  }
+}

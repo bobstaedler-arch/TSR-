@@ -1,0 +1,164 @@
+// .thankdiv{
+//     padding:12rem 0rem 1rem 0rem;
+//     text-align: center;
+//     font-size: 38px;
+//     // padding:10px;
+// }
+// .tickdiv{
+//     text-align: center;
+//     justify-content: center;
+//     padding:1rem;
+// }
+// .tickicon{
+//     font-size: 70px;
+//     color:#262262;
+//     border:2px solid #262262;
+//     border-radius: 50px; 
+// }
+// .msgdiv{
+//     text-align: center;
+//     font-size: 20px;
+//     padding:1rem;
+// }
+// .btndiv{
+//     text-align: center;
+//     justify-content: center;
+//     padding:1rem;
+// }
+// .homebtn{
+//     background-color: #262262;
+//     font-size: 16px;
+//     border-radius: 15px;
+//     padding:15px 40px 15px 40px;
+//     color:white;
+// }
+.instruction-section {
+    text-align: center;
+
+    h5 {
+        font-size: 24px;
+        line-height: 24px;
+        font-family: var(--font-SSB);
+        color: var(--ion-input-color);
+        padding-bottom: 10px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 24px;
+        padding-bottom: 30px;
+    }
+
+    h6 {
+        font-size: 16px;
+        line-height: 24px;
+        font-family: var(--font-SM);
+        padding: 0px 44px;
+    }
+}
+
+.pie {
+    --b: 12px;
+    --c: var(--ion-secondary-color-text);
+    --w: 114px;
+
+    width: var(--w);
+    aspect-ratio: 1;
+    position: relative;
+    display: inline-grid;
+    margin: 5px;
+    place-content: center;
+    font-size: 22px;
+    font-family: var(--font-SSB);
+}
+
+.pie:before,
+.pie:after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background-color: #ECE5EF !important;
+}
+
+.pie:before {
+    inset: 0;
+    background:
+        radial-gradient(farthest-side, var(--c) 98%, #0000) top/var(--b) var(--b) no-repeat,
+        conic-gradient(var(--c) calc(var(--p)*1%), #0000 0);
+    -webkit-mask: radial-gradient(farthest-side, #0000 calc(99% - var(--b)), #000 calc(100% - var(--b)));
+    mask: radial-gradient(farthest-side, #0000 calc(99% - var(--b)), #000 calc(100% - var(--b)));
+}
+
+.pie:after {
+    inset: calc(50% - var(--b)/2);
+    background: var(--ion-secondary-color-text) !important;
+    transform: rotate(calc(var(--p)*3.6deg)) translateY(calc(50% - var(--w)/2));
+}
+
+.animate {
+    animation: p 1s .5s both;
+}
+
+.no-round:before {
+    background-size: 0 0, auto;
+}
+
+.no-round:after {
+    content: none;
+}
+
+@keyframes p {
+    from {
+        --p: 0
+    }
+}
+
+body {
+    background: #ddd;
+}
+
+.btn-section {
+    text-align: center;
+    padding:25px 16px;
+    ion-button {
+        width: 100%;
+        --background: var(--ion-secondary-color-text);
+        --background-activated: var(--ion-secondary-color-text);
+        color: var(--ion-color-secondary-contrast);
+        font-size: 18px;
+        line-height: 24px;
+        text-transform: capitalize;
+    }
+
+    h6 {
+        font-size: 16px;
+        line-height: 24px;
+        color: var(--ion-login-primary);
+        padding-top: 10px;
+    }
+}
+
+
+ion-footer {
+    background: transparent;
+}
+
+.footer-section {
+    position: absolute;
+    width: 100%;
+    height: 98px;
+    left: 0px;
+    bottom: 0px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #FFFFFF 100%);
+}
+
+// .footer-border {
+//     background: var(--ion-input-color);
+//     border-radius: 2.5px;
+//     position: absolute;
+//     bottom: 10px;
+//     width: 134px;
+//     height: 5px;
+//     left: 50%;
+//     transform: translateX(-50%);
+// }

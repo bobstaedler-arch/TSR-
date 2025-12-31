@@ -1,0 +1,107 @@
+<ion-content>
+  <ion-row class="headerRow">
+    <ion-col size="12">
+      <div class="sign-header">
+        <img src="assets/images/logo.png" alt="" />
+        <h3 class="ion-no-margin">Create An Account</h3>
+        <p class="ion-no-margin">Please enter the details below to get started preserving your memories!</p>
+      </div>
+    </ion-col>
+  </ion-row>
+  <ion-row class="form-row">
+    <ion-col size="12">
+      <div class="form-group">
+        <form [formGroup]="validations_form">
+          <label class="lable">First Name<span>&nbsp;*</span></label>
+          <ion-item>
+            <img src="assets/icon/user.png" class="key" alt="" />
+            <ion-input type="text" placeholder="First name*" formControlName="first_name" required></ion-input>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.first_name">
+              <div class="error-message"
+                *ngIf="validations_form.get('first_name').hasError(validation.type) && (validations_form.get('first_name').dirty || validations_form.get('first_name').touched)">
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+
+          <label class="lable">Second Name<span>&nbsp;*</span></label>
+          <ion-item>
+            <img src="assets/icon/user.png" class="key" alt="" />
+            <ion-input type="text" placeholder="Last name*" formControlName="last_name"></ion-input>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.last_name">
+              <div class="error-message"
+                *ngIf="validations_form.get('last_name').hasError(validation.type) && (validations_form.get('last_name').dirty || validations_form.get('last_name').touched)">
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+
+          <label class="lable">Email Id<span>&nbsp;*</span></label>
+          <ion-item>
+            <img src="assets/icon/envelope.png" class="envelope" alt="" />
+            <ion-input type="email" placeholder="Email Address*" formControlName="email"></ion-input>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.email">
+              <div class="error-message"
+                *ngIf="validations_form.get('email').hasError(validation.type) && (validations_form.get('email').dirty || validations_form.get('email').touched)">
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+
+          <label class="lable">Password<span>&nbsp;*</span></label>
+          <ion-item>
+            <img src="assets/icon/key.png" class="key" alt="" />
+            <ion-input [type]="passwordType" placeholder="Password*" formControlName="password"></ion-input>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.password">
+              <div class="error-message"
+                *ngIf="validations_form.get('password').hasError(validation.type) && (validations_form.get('password').dirty || validations_form.get('password').touched)">
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+
+          <label class="lable">Add a Group<span>&nbsp;*</span></label>
+          <ion-item>
+            <img src="assets/icon/group-user.png" class="role-key" alt="" />
+            <ion-select formControlName="role" placeholder="Select Your Group" interface="action-sheet" mode="ios">
+              <ion-select-option *ngFor="let role of roles" [value]="role.id">{{role.name}}</ion-select-option>
+            </ion-select>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.role">
+              <div class="error-message"
+                *ngIf="validations_form.get('role').hasError(validation.type) && (validations_form.get('role').dirty || validations_form.get('role').touched)">
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+        </form>
+      </div>
+    </ion-col>
+
+    <ion-col class="bottom-btn">
+      <!-- [disabled]="!validations_form.valid" -->
+      <ion-button mode="ios" (click)="onSubmit(validations_form.value)">GET STARTED</ion-button>
+      <p class="signup">
+        Already have an account?
+        <span class="highlight" [routerLink]="['/login']">Log in</span>
+      </p>
+    </ion-col>
+
+
+  </ion-row>
+</ion-content>
+
+<ion-footer class="ion-no-border">
+  <ion-row>
+    <div class="footer-border"></div>
+  </ion-row>
+</ion-footer>

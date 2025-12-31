@@ -1,0 +1,682 @@
+// Ionic Variables and Theming. For more info, please see:
+// http://ionicframework.com/docs/theming/
+
+/** Ionic CSS Variables **/
+@font-face {
+  font-family: "MyriadPro-Regular";
+  src: url("../assets/fonts/MyriadPro-Regular/MyriadPro-Regular.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/MyriadPro-Regular/MyriadPro-Regular.otf") format("opentype"),
+    url("../assets/fonts/MyriadPro-Regular/MyriadPro-Regular.woff") format("woff"),
+    url("../assets/fonts/MyriadPro-Regular/MyriadPro-Regular.ttf") format("truetype"),
+    url("../assets/fonts/MyriadPro-Regular/MyriadPro-Regular.svg#MyriadPro-Regular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "NexaLight";
+  src: url("../assets/fonts/NexaLight/NexaLight.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/NexaLight/NexaLight.otf") format("opentype"),
+    url("../assets/fonts/NexaLight/NexaLight.woff") format("woff"),
+    url("../assets/fonts/NexaLight/NexaLight.ttf") format("truetype"),
+    url("../assets/fonts/NexaLight/NexaLight.svg#NexaLight") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "NexaBold";
+  src: url("../assets/fonts/NexaBold/NexaBold.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/NexaBold/NexaBold.otf") format("opentype"),
+    url("../assets/fonts/NexaBold/NexaBold.woff") format("woff"),
+    url("../assets/fonts/NexaBold/NexaBold.ttf") format("truetype"),
+    url("../assets/fonts/NexaBold/NexaBold.svg#NexaBold") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins-Light";
+  src: url("../assets/fonts/Poppins-Light/Poppins-Light.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Poppins-Light/Poppins-Light.otf") format("opentype"),
+    url("../assets/fonts/Poppins-Light/Poppins-Light.woff") format("woff"),
+    url("../assets/fonts/Poppins-Light/Poppins-Light.ttf") format("truetype"),
+    url("../assets/fonts/Poppins-Light/Poppins-Light.svg#Poppins-Light") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins-Regular";
+  src: url("../assets/fonts/Poppins-Regular/Poppins-Regular.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Poppins-Regular/Poppins-Regular.otf") format("opentype"),
+    url("../assets/fonts/Poppins-Regular/Poppins-Regular.woff") format("woff"),
+    url("../assets/fonts/Poppins-Regular/Poppins-Regular.ttf") format("truetype"),
+    url("../assets/fonts/Poppins-Regular/Poppins-Regular.svg#Poppins-Regular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins-Medium";
+  src: url("../assets/fonts/Poppins-Medium/Poppins-Medium.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Poppins-Medium/Poppins-Medium.otf") format("opentype"),
+    url("../assets/fonts/Poppins-Medium/Poppins-Medium.woff") format("woff"),
+    url("../assets/fonts/Poppins-Medium/Poppins-Medium.ttf") format("truetype"),
+    url("../assets/fonts/Poppins-Medium/Poppins-Medium.svg#Poppins-Medium") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins-SemiBold";
+  src: url("../assets/fonts/Poppins-SemiBold/Poppins-SemiBold.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Poppins-SemiBold/Poppins-SemiBold.otf") format("opentype"),
+    url("../assets/fonts/Poppins-SemiBold/Poppins-SemiBold.woff") format("woff"),
+    url("../assets/fonts/Poppins-SemiBold/Poppins-SemiBold.ttf") format("truetype"),
+    url("../assets/fonts/Poppins-SemiBold/Poppins-SemiBold.svg#Poppins-SemiBold") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins-MediumItalic";
+  src: url("../assets/fonts/Poppins-MediumItalic/Poppins-MediumItalic.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Poppins-MediumItalic/Poppins-MediumItalic.otf") format("opentype"),
+    url("../assets/fonts/Poppins-MediumItalic/Poppins-MediumItalic.woff") format("woff"),
+    url("../assets/fonts/Poppins-MediumItalic/Poppins-MediumItalic.ttf") format("truetype"),
+    url("../assets/fonts/Poppins-MediumItalic/Poppins-MediumItalic.svg#Poppins-MediumItalic") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "GothamPro-Light";
+  src: url("../assets/fonts/GothamPro-Light/GothamPro-Light.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/GothamPro-Light/GothamPro-Light.woff") format("woff"),
+    url("../assets/fonts/GothamPro-Light/GothamPro-Light.ttf") format("truetype"),
+    url("../assets/fonts/GothamPro-Light/GothamPro-Light.svg#GothamPro-Light") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Gotham-Bold";
+  src: url("../assets/fonts/Gotham-Bold/Gotham-Bold.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Gotham-Bold/Gotham-Bold.otf") format("opentype"),
+    url("../assets/fonts/Gotham-Bold/Gotham-Bold.woff") format("woff"),
+    url("../assets/fonts/Gotham-Bold/Gotham-Bold.ttf") format("truetype"),
+    url("../assets/fonts/Gotham-Bold/Gotham-Bold.svg#Gotham-Bold") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Heebo-Medium";
+  src: url("../assets/fonts/Heebo-Medium/Heebo-Medium.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Heebo-Medium/Heebo-Medium.woff") format("woff"),
+    url("../assets/fonts/Heebo-Medium/Heebo-Medium.ttf") format("truetype"),
+    url("../assets/fonts/Heebo-Medium/Heebo-Medium.svg#Heebo-Medium") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Heebo-Bold";
+  src: url("../assets/fonts/Heebo-Bold/Heebo-Bold.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Heebo-Bold/Heebo-Bold.woff") format("woff"),
+    url("../assets/fonts/Heebo-Bold/Heebo-Bold.ttf") format("truetype"),
+    url("../assets/fonts/Heebo-Bold/Heebo-Bold.svg#Heebo-Bold") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Heebo-ExtraBold";
+  src: url("../assets/fonts/Heebo-ExtraBold/Heebo-ExtraBold.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Heebo-ExtraBold/Heebo-ExtraBold.woff") format("woff"),
+    url("../assets/fonts/Heebo-ExtraBold/Heebo-ExtraBold.ttf") format("truetype"),
+    url("../assets/fonts/Heebo-ExtraBold/Heebo-ExtraBold.svg#Heebo-ExtraBold") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Heebo-Regular";
+  src: url("../assets/fonts/Heebo-Regular/Heebo-Regular.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Heebo-Regular/Heebo-Regular.woff") format("woff"),
+    url("../assets/fonts/Heebo-Regular/Heebo-Regular.ttf") format("truetype"),
+    url("../assets/fonts/Heebo-Regular/Heebo-Regular.svg#Heebo-Regular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: "Heebo-Thin";
+  src: url("../assets/fonts/Heebo-Thin/Heebo-Thin.eot?#iefix") format("embedded-opentype"),
+    url("../assets/fonts/Heebo-Thin/Heebo-Thin.woff") format("woff"),
+    url("../assets/fonts/Heebo-Thin/Heebo-Thin.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter-Black';
+  src: url('../assets/fonts/Inter/Inter-Black.eot');
+  src: url('../assets/fonts/Inter/Inter-Black.eot?#iefix') format('embedded-opentype'),
+    url('../assets/fonts/Inter/Inter-Black.woff2') format('woff2'),
+    url('../assets/fonts/Inter/Inter-Black.woff') format('woff'),
+    url('../assets/fonts/Inter/Inter-Black.ttf') format('truetype'),
+    url('../assets/fonts/Inter/Inter-Black.svg#Inter-Black') format('svg');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter-ExtraLight';
+  src: url('../assets/fonts/Inter/Inter-ExtraLight.eot');
+  src: url('../assets/fonts/Inter/Inter-ExtraLight.eot?#iefix') format('embedded-opentype'),
+    url('../assets/fonts/Inter/Inter-ExtraLight.woff2') format('woff2'),
+    url('../assets/fonts/Inter/Inter-ExtraLight.woff') format('woff'),
+    url('../assets/fonts/Inter/Inter-ExtraLight.ttf') format('truetype'),
+    url('../assets/fonts/Inter/Inter-ExtraLight.svg#Inter-ExtraLight') format('svg');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter-Bold';
+  src: url('../assets/fonts/Inter/Inter-Bold.eot');
+  src: url('../assets/fonts/Inter/Inter-Bold.eot?#iefix') format('embedded-opentype'),
+    url('../assets/fonts/Inter/Inter-Bold.woff2') format('woff2'),
+    url('../assets/fonts/Inter/Inter-Bold.woff') format('woff'),
+    url('../assets/fonts/Inter/Inter-Bold.ttf') format('truetype'),
+    url('../assets/fonts/Inter/Inter-Bold.svg#Inter-Bold') format('svg');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter-ExtraBold';
+  src: url('../assets/fonts/Inter/Inter-ExtraBold.eot');
+  src: url('../assets/fonts/Inter/Inter-ExtraBold.eot?#iefix') format('embedded-opentype'),
+    url('../assets/fonts/Inter/Inter-ExtraBold.woff2') format('woff2'),
+    url('../assets/fonts/Inter/Inter-ExtraBold.woff') format('woff'),
+    url('../assets/fonts/Inter/Inter-ExtraBold.ttf') format('truetype'),
+    url('../assets/fonts/Inter/Inter-ExtraBold.svg#Inter-ExtraBold') format('svg');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter-SemiBold';
+  src: url('../assets/fonts/Inter/Inter-SemiBold.eot');
+  src: url('../assets/fonts/Inter/Inter-SemiBold.eot?#iefix') format('embedded-opentype'),
+    url('../assets/fonts/Inter/Inter-SemiBold.woff2') format('woff2'),
+    url('../assets/fonts/Inter/Inter-SemiBold.woff') format('woff'),
+    url('../assets/fonts/Inter/Inter-SemiBold.ttf') format('truetype'),
+    url('../assets/fonts/Inter/Inter-SemiBold.svg#Inter-SemiBold') format('svg');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter-Regular';
+  src: url('../assets/fonts/Inter/Inter-Regular.eot');
+  src: url('../assets/fonts/Inter/Inter-Regular.eot?#iefix') format('embedded-opentype'),
+    url('../assets/fonts/Inter/Inter-Regular.woff2') format('woff2'),
+    url('../assets/fonts/Inter/Inter-Regular.woff') format('woff'),
+    url('../assets/fonts/Inter/Inter-Regular.ttf') format('truetype'),
+    url('../assets/fonts/Inter/Inter-Regular.svg#Inter-Regular') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter-Light';
+  src: url('../assets/fonts/Inter/Inter-Light.eot');
+  src: url('../assets/fonts/Inter/Inter-Light.eot?#iefix') format('embedded-opentype'),
+    url('../assets/fonts/Inter/Inter-Light.woff2') format('woff2'),
+    url('../assets/fonts/Inter/Inter-Light.woff') format('woff'),
+    url('../assets/fonts/Inter/Inter-Light.ttf') format('truetype'),
+    url('../assets/fonts/Inter/Inter-Light.svg#Inter-Light') format('svg');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter-Medium';
+  src: url('../assets/fonts/Inter/Inter-Medium.eot');
+  src: url('../assets/fonts/Inter/Inter-Medium.eot?#iefix') format('embedded-opentype'),
+    url('../assets/fonts/Inter/Inter-Medium.woff2') format('woff2'),
+    url('../assets/fonts/Inter/Inter-Medium.woff') format('woff'),
+    url('../assets/fonts/Inter/Inter-Medium.ttf') format('truetype'),
+    url('../assets/fonts/Inter/Inter-Medium.svg#Inter-Medium') format('svg');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter-Thin';
+  src: url('../assets/fonts/Inter/Inter-Thin.eot');
+  src: url('../assets/fonts/Inter/Inter-Thin.eot?#iefix') format('embedded-opentype'),
+    url('../assets/fonts/Inter/Inter-Thin.woff2') format('woff2'),
+    url('../assets/fonts/Inter/Inter-Thin.woff') format('woff'),
+    url('../assets/fonts/Inter/Inter-Thin.ttf') format('truetype'),
+    url('../assets/fonts/Inter/Inter-Thin.svg#Inter-Thin') format('svg');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SFPro-Regular';
+  src: url('../assets/fonts/SFPro-Regular/SFProDisplay-Regular.eot');
+  src: url('../assets/fonts/SFPro-Regular/SFProDisplay-Regular.eot') format('embedded-opentype'),
+    url('../assets/fonts/SFPro-Regular/SFProDisplay-Regular.woff2') format('woff2'),
+    url('../assets/fonts/SFPro-Regular/SFProDisplay-Regular.woff') format('woff'),
+    url('../assets/fonts/SFPro-Regular/SFProDisplay-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'SFPro-Medium';
+  src: url('../assets/fonts/SFPro-Medium/SFProDisplay-Medium.eot');
+  src: url('../assets/fonts/SFPro-Medium/SFProDisplay-Medium.eot') format('embedded-opentype'),
+    url('../assets/fonts/SFPro-Medium/SFProDisplay-Medium.woff2') format('woff2'),
+    url('../assets/fonts/SFPro-Medium/SFProDisplay-Medium.woff') format('woff'),
+    url('../assets/fonts/SFPro-Medium/SFProDisplay-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SFPro-Bold';
+  src: url('../assets/fonts/SFPro-bold/SFProDisplay-Bold.eot');
+  src: url('../assets/fonts/SFPro-bold/SFProDisplay-Bold.eot') format('embedded-opentype'),
+    url('../assets/fonts/SFPro-bold/SFProDisplay-Bold.woff2') format('woff2'),
+    url('../assets/fonts/SFPro-bold/SFProDisplay-Bold.woff') format('woff'),
+    url('../assets/fonts/SFPro-bold/SFProDisplay-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+
+
+/** Ionic CSS Variables **/
+:root {
+  // font family
+
+  --font-MPR: "MyriadPro-Regular";
+  --font-NL: "NexaLight";
+  --font-NB: "NexaBold";
+  --font-PL: "Poppins-Light";
+  --font-PR: "Poppins-Regular";
+  --font-PM: "Poppins-Medium";
+  --font-PSB: "Poppins-SemiBold";
+  --font-PMI: "Poppins-MediumItalic";
+  --font-GPL: "GothamPro-Light";
+  --font-GB: "Gotham-Bold";
+  --font-HM: "Heebo-Medium";
+  --font-HB: "Heebo-Bold";
+  --font-HEB: "Heebo-ExtraBold";
+  --font-HR: "Heebo-Regular";
+  --font-IBL: "Iner-Black";
+  --font-IEL: "Inter-ExtraLight";
+  --font-IB: "Inter-Bold";
+  --font-IEB: "Inter-ExtraBold";
+  --font-SB: "Inter-SemiBold";
+  --font-IR: "Inter-Regular";
+  --font-IL: "Inter-Light";
+  --font-IM: "Inter-Medium";
+  --font-IT: "Inter-Thin";
+  --font-SR: "SFPro-Regular";
+  --font-SM: "SFPro-Medium";
+  --font-SSB: "SFPro-Bold";
+
+
+
+
+  --ion-input-border: #222222;
+  --ion-input-color:#212529;
+  --ion-input-secondary:#808080;
+  --ion-overlay-background-rgba: 0, 0, 0, 1;
+
+
+  /** primary **/
+  --ion-color-quiz-primary:#262262;
+  --ion-color-quiz-secondary:#eb5757;
+  --ion-color-primary-1: #3880ff;
+  --ion-color-primary-rgba: 56 128 255 / 12%;
+  --ion-color-primary-rgb: 56, 128, 255;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #3171e0;
+  --ion-color-primary-tint: #4c8dff;
+  --ion-header-background: #0b50e5;
+  --ion-title-border: #3c73ea;
+  --ion-start-line: #5585ed;
+  --ion-top-border: #ececec;
+  --ion-content-primary: #f0f6fd;
+  --concrete: #f2f2f2;
+  --concrete2: #f3f1f1;
+  --swiper-pagination-dots: #856969;
+  --bullet-background-active: #3880ff;
+  --ion-logo-back: #D9D9D9;
+  --ion-login-text: #0D253C;
+  --ion-input-border: #EEEEEE;
+  --ion-forget-color: #089dca;
+  --ion-primary-color-3: #009CCB;
+  --ion-secondary-color-text:#0a2342;
+  --ion-footer-border: #E8ECF4;
+  --ion-register-text: #2D4379;
+  --ion-secondary-color:#D0D5DD;
+  --ion-login-secondary:#F15561;
+  --ion-login-primary:#343A40;
+
+  /** secondary **/
+  --ion-color-secondary: #3dc2ff;
+  --ion-color-secondary-rgb: 61, 194, 255;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #36abe0;
+  --ion-color-secondary-tint: #50c8ff;
+
+  /** tertiary **/
+  --ion-color-tertiary: #5260ff;
+  --ion-color-tertiary-rgb: 82, 96, 255;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #4854e0;
+  --ion-color-tertiary-tint: #6370ff;
+
+  /** success **/
+  --ion-color-success: #2dd36f;
+  --ion-color-success-rgb: 45, 211, 111;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #28ba62;
+  --ion-color-success-tint: #42d77d;
+
+  /** warning **/
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255, 196, 9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
+
+  /** danger **/
+  --ion-color-danger: #eb445a;
+  --ion-color-danger-rgb: 235, 68, 90;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #cf3c4f;
+  --ion-color-danger-tint: #ed576b;
+
+  /** dark **/
+  --ion-color-dark: #222428;
+  --ion-color-dark-rgb: 34, 36, 40;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #1e2023;
+  --ion-color-dark-tint: #383a3e;
+
+  /** medium **/
+  --ion-color-medium: #92949c;
+  --ion-color-medium-rgb: 146, 148, 156;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #808289;
+  --ion-color-medium-tint: #9d9fa6;
+
+  /** light **/
+  --ion-color-light: #f4f5f8;
+  --ion-color-light-rgb: 244, 245, 248;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d7d8da;
+  --ion-color-light-tint: #f5f6f9;
+
+  /** border-color **/
+
+
+
+  /** ion-primary **/
+  --ion-primary-color: #7340F6;
+  --ion-text-primary-color: #7a7879;
+  --ion-head-primary-color: #383637;
+  --grayNurse: #ebeeea;
+  --white: #ffffff;
+  --cameo: #115D98;
+  --ion-button-bg-color: #F29E38;
+  --transparent: transparent;
+  --sandrift: #1a2b48;
+  --tobaccoBrown: #1a2b48;
+  --mongoose: #115D98;
+  --zorba: #ccc6c6;
+  --sandal: #214682;
+  --ebb: #f3f0f0;
+  --ebb2: #ede6e6;
+  --beaver: #8d7258;
+  --concrete: #f2f2f2;
+  --concrete2: #f3f1f1;
+  --gray: #1a2b48;
+  --fadedGrey: #e6e6e6;
+  --silver: #c7c7c7;
+  --silver2: #bbbbbb;
+  --silver3: #c9c9c9;
+  --silver4: #c5c5c5;
+  --doveGray: #6b6b6b;
+  --softAmber: #d4c7b9;
+  --sidecar: #f3dac1;
+  --wildSand: #f4f3f3;
+  --mercury: #e5e3e3;
+  --mercury2: #e3e3e3;
+  --alto: #d1d1d1;
+  --torchRed: #ff0646;
+  --mountainMeadow: #23cf7c;
+  --softPeach: #f8f1f1;
+  --alabaster: #f8f8f8;
+  --riptide: #6de8a7;
+  --nobel: #b6b6b6;
+  --shamrock: #39dd92;
+  --alto2: #d2d2d2;
+  --gallery: #f0efef;
+  --gallery2: #f0eeee;
+  --silverChalice: #a7a7a7;
+  --silverChalice2: #a3a3a3;
+  --silverChalice3: #adadad;
+  --silverChalice4: #aeaeae;
+  --bonJour: #e3dddd;
+  --boulder: #797979;
+  --boulder2: #070707;
+  --pastelGreen: #58d982;
+  --mineShaft: #393939;
+  --mischka: #d2d5dc;
+  --aluminium: #a4a8b2;
+  --iron: #d6dadb;
+  --domino: #91765d;
+  --softPeach: #f3ecec;
+  --osloGray: #8e9599;
+  --mako: #404850;
+  --mantis: #76d172;
+  --amaranth: #eb445a;
+  --soft-Peach: #f0e8e8;
+  --pumpkin: #ff7518;
+  --nboulder: #fbf3f3;
+  --noText: #7b7b7b;
+
+}
+
+// @media (prefers-color-scheme: dark) {
+//   /*
+//    * Dark Colors
+//    * -------------------------------------------
+//    */
+
+//   body {
+//     --ion-color-primary: #428cff;
+//     --ion-color-primary-rgb: 66, 140, 255;
+//     --ion-color-primary-contrast: #ffffff;
+//     --ion-color-primary-contrast-rgb: 255, 255, 255;
+//     --ion-color-primary-shade: #3a7be0;
+//     --ion-color-primary-tint: #5598ff;
+
+//     --ion-color-secondary: #50c8ff;
+//     --ion-color-secondary-rgb: 80, 200, 255;
+//     --ion-color-secondary-contrast: #ffffff;
+//     --ion-color-secondary-contrast-rgb: 255, 255, 255;
+//     --ion-color-secondary-shade: #46b0e0;
+//     --ion-color-secondary-tint: #62ceff;
+
+//     --ion-color-tertiary: #6a64ff;
+//     --ion-color-tertiary-rgb: 106, 100, 255;
+//     --ion-color-tertiary-contrast: #ffffff;
+//     --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+//     --ion-color-tertiary-shade: #5d58e0;
+//     --ion-color-tertiary-tint: #7974ff;
+
+//     --ion-color-success: #2fdf75;
+//     --ion-color-success-rgb: 47, 223, 117;
+//     --ion-color-success-contrast: #000000;
+//     --ion-color-success-contrast-rgb: 0, 0, 0;
+//     --ion-color-success-shade: #29c467;
+//     --ion-color-success-tint: #44e283;
+
+//     --ion-color-warning: #ffd534;
+//     --ion-color-warning-rgb: 255, 213, 52;
+//     --ion-color-warning-contrast: #000000;
+//     --ion-color-warning-contrast-rgb: 0, 0, 0;
+//     --ion-color-warning-shade: #e0bb2e;
+//     --ion-color-warning-tint: #ffd948;
+
+//     --ion-color-danger: #ff4961;
+//     --ion-color-danger-rgb: 255, 73, 97;
+//     --ion-color-danger-contrast: #ffffff;
+//     --ion-color-danger-contrast-rgb: 255, 255, 255;
+//     --ion-color-danger-shade: #e04055;
+//     --ion-color-danger-tint: #ff5b71;
+
+//     --ion-color-dark: #f4f5f8;
+//     --ion-color-dark-rgb: 244, 245, 248;
+//     --ion-color-dark-contrast: #000000;
+//     --ion-color-dark-contrast-rgb: 0, 0, 0;
+//     --ion-color-dark-shade: #d7d8da;
+//     --ion-color-dark-tint: #f5f6f9;
+
+//     --ion-color-medium: #989aa2;
+//     --ion-color-medium-rgb: 152, 154, 162;
+//     --ion-color-medium-contrast: #000000;
+//     --ion-color-medium-contrast-rgb: 0, 0, 0;
+//     --ion-color-medium-shade: #86888f;
+//     --ion-color-medium-tint: #a2a4ab;
+
+//     --ion-color-light: #222428;
+//     --ion-color-light-rgb: 34, 36, 40;
+//     --ion-color-light-contrast: #ffffff;
+//     --ion-color-light-contrast-rgb: 255, 255, 255;
+//     --ion-color-light-shade: #1e2023;
+//     --ion-color-light-tint: #383a3e;
+//   }
+
+//   /*
+//    * iOS Dark Theme
+//    * -------------------------------------------
+//    */
+
+//   .ios body {
+//     --ion-background-color: #000000;
+//     --ion-background-color-rgb: 0, 0, 0;
+
+//     --ion-text-color: #ffffff;
+//     --ion-text-color-rgb: 255, 255, 255;
+
+//     --ion-color-step-50: #0d0d0d;
+//     --ion-color-step-100: #1a1a1a;
+//     --ion-color-step-150: #262626;
+//     --ion-color-step-200: #333333;
+//     --ion-color-step-250: #404040;
+//     --ion-color-step-300: #4d4d4d;
+//     --ion-color-step-350: #595959;
+//     --ion-color-step-400: #666666;
+//     --ion-color-step-450: #737373;
+//     --ion-color-step-500: #808080;
+//     --ion-color-step-550: #8c8c8c;
+//     --ion-color-step-600: #999999;
+//     --ion-color-step-650: #a6a6a6;
+//     --ion-color-step-700: #b3b3b3;
+//     --ion-color-step-750: #bfbfbf;
+//     --ion-color-step-800: #cccccc;
+//     --ion-color-step-850: #d9d9d9;
+//     --ion-color-step-900: #e6e6e6;
+//     --ion-color-step-950: #f2f2f2;
+
+//     --ion-item-background: #000000;
+
+//     --ion-card-background: #1c1c1d;
+//   }
+
+//   .ios ion-modal {
+//     --ion-background-color: var(--ion-color-step-100);
+//     --ion-toolbar-background: var(--ion-color-step-150);
+//     --ion-toolbar-border-color: var(--ion-color-step-250);
+//   }
+
+
+//   /*
+//    * Material Design Dark Theme
+//    * -------------------------------------------
+//    */
+
+//   .md body {
+//     --ion-background-color: #121212;
+//     --ion-background-color-rgb: 18, 18, 18;
+
+//     --ion-text-color: #ffffff;
+//     --ion-text-color-rgb: 255, 255, 255;
+
+//     --ion-border-color: #222222;
+
+//     --ion-color-step-50: #1e1e1e;
+//     --ion-color-step-100: #2a2a2a;
+//     --ion-color-step-150: #363636;
+//     --ion-color-step-200: #414141;
+//     --ion-color-step-250: #4d4d4d;
+//     --ion-color-step-300: #595959;
+//     --ion-color-step-350: #656565;
+//     --ion-color-step-400: #717171;
+//     --ion-color-step-450: #7d7d7d;
+//     --ion-color-step-500: #898989;
+//     --ion-color-step-550: #949494;
+//     --ion-color-step-600: #a0a0a0;
+//     --ion-color-step-650: #acacac;
+//     --ion-color-step-700: #b8b8b8;
+//     --ion-color-step-750: #c4c4c4;
+//     --ion-color-step-800: #d0d0d0;
+//     --ion-color-step-850: #dbdbdb;
+//     --ion-color-step-900: #e7e7e7;
+//     --ion-color-step-950: #f3f3f3;
+
+//     --ion-item-background: #1e1e1e;
+
+//     --ion-toolbar-background: #1f1f1f;
+
+//     --ion-tab-bar-background: #1f1f1f;
+
+//     --ion-card-background: #1e1e1e;
+//   }
+// }

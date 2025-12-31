@@ -1,0 +1,68 @@
+<ion-content>
+  <ion-row class="headerRow">
+    <ion-col size="12" class="sign-header">
+      <div>
+        <img src="assets/images/siliconvalley.jpeg" alt="" class="loginLogo" />
+        <h3 class="ion-no-margin">The Synergy Report</h3>
+        <p class="ion-no-margin">Welcome back!</p>
+      </div>
+    </ion-col>
+  </ion-row>
+</ion-content>
+
+<!-- <ion-row class="form-row">
+    <ion-col size="12">
+      <div class="form-group">
+        <form [formGroup]="validations_form">
+          <label class="lable">Email Id<span>&nbsp;*</span></label>
+          <ion-item>
+            <img src="assets/icon/envelope.png" class="envelope" alt="" />
+            <ion-input type="email" placeholder="Email Address*" formControlName="email"></ion-input>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.email">
+              <div class="error-message"
+                *ngIf="validations_form.get('email').hasError(validation.type) && (validations_form.get('email').dirty || validations_form.get('email').touched)">
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+          <label class="lable">Password<span>&nbsp;*</span></label>
+          <ion-item>
+            <img src="assets/icon/key.png" class="key" alt="" />
+            <ion-input [type]="passwordType" placeholder="Password*" formControlName="password"></ion-input>
+          </ion-item>
+          <div class="inputHelpText">
+            <ng-container *ngFor="let validation of validation_messages.password">
+              <div class="error-message"
+                *ngIf="validations_form.get('password').hasError(validation.type) && (validations_form.get('password').dirty || validations_form.get('password').touched)">
+                {{validation.message}}
+              </div>
+            </ng-container>
+          </div>
+          <div class="forgot-password">
+            <ion-item class="check-box">
+              <ion-checkbox slot="start"></ion-checkbox>
+              <ion-label>Remember</ion-label>
+            </ion-item>
+            <p class="forget" [routerLink]="['/forget-password']">
+              Forgot password?
+            </p>
+          </div>
+        </form>
+      </div>
+    </ion-col>
+    
+    <ion-col class="bottom-btn">
+      <ion-button mode="ios" (click)="onSubmit(validations_form.value)">Log In</ion-button>
+      <p class="signup">
+        Don't have an account?
+        <span class="highlight" [routerLink]="['/sign-up']">Sign Up</span>
+      </p>
+    </ion-col>
+  </ion-row> -->
+
+<!-- </ion-content>
+<ion-footer class="ion-no-border">
+  <div class="footer-border"></div>
+</ion-footer> -->

@@ -1,0 +1,89 @@
+<!-- <ion-header>
+  <div>
+    <p class="ion-no-margin">Events and Announcements</p>
+  </div>
+</ion-header> -->
+
+<ion-content>
+  <ion-row class="customHeaderDasboard">
+    <ion-row class="header-section">
+      <ion-col size="2" class="profile-icon"> </ion-col>
+      <ion-col size="8" class="logo-icon">
+        <img src="assets/images/siliconvalley.png" alt=" " />
+      </ion-col>
+      <ion-col size="2" class="setting-img"> </ion-col>
+      <ion-col size="12" class="titleSection">
+        <h3 class="ion-no-margin">Events and Announcements</h3>
+      </ion-col>
+    </ion-row>
+  </ion-row>
+  <div class="frame-section">
+    <ion-row class="calanderCol">
+      <ion-col size="12">
+        <ion-datetime
+          presentation="date"
+          size="cover"
+          mode="md"
+          (ionChange)="selectEvent($event, 0)"
+          time="hide"
+          class="calender-custom"
+        ></ion-datetime>
+      </ion-col>
+    </ion-row>
+
+    <ion-row *ngIf="filter.length > 0" class="event-details">
+      <ion-col>
+        <ion-card
+          *ngFor="let event of filter"
+          [routerLink]="[ '/events/', event.id]"
+        >
+          <div
+            style="background-image: url('{{imageUrl}}{{event.feature_img}}') , url('assets/images/feature-image.jpg')"
+            class="img-section"
+          >
+            <div>
+              <img src="assets/icon/plus.svg" alt=" " />
+              <p class="ion-no-margin">{{event.event_name}}</p>
+            </div>
+          </div>
+          <ion-row class="event-details-bottom">
+            <ion-col size="6" class="event-date-section">
+              <h6 class="ion-no-margin">Event Date:</h6>
+              <p class="ion-no-margin">
+                <img src="assets/icon/clock.svg" alt="" /> {{
+                event.event_start_date| date: "dd MMM,yyyy"}}
+              </p>
+            </ion-col>
+            <ion-col size="6" class="event-description">
+              <h6 class="ion-no-margin">Event Description</h6>
+              <p class="ion-no-margin" innerHTML="{{event.event_details}}"></p>
+            </ion-col>
+          </ion-row>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+
+    <ion-row class="event-skeleton" *ngIf="!filter">
+      <ion-col size="12">
+        <ion-skeleton-text
+          [animated]="true"
+          class="upper-skeleton"
+        ></ion-skeleton-text>
+        <ion-skeleton-text
+          [animated]="true"
+          class="lower-skeleton"
+        ></ion-skeleton-text>
+      </ion-col>
+    </ion-row>
+
+    <ion-row class="no-event" *ngIf="filter.length == 0">
+      <ion-col size="12">
+        <p class="ion-no-margin">No events on selected date</p>
+      </ion-col>
+    </ion-row>
+  </div>
+</ion-content>
+
+<ion-footer class="ion-no-border footer-section">
+  <app-tabs></app-tabs>
+</ion-footer>

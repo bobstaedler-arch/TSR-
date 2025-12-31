@@ -1,0 +1,36 @@
+<ion-row class="tab-background">
+
+  <ion-col size="2.3" (click)="goToNews()" [ngClass]="{'active': activeTab == 'news'}">
+    <img src="assets/icon/book.svg" alt="" class="icon" *ngIf="activeTab != 'news'"/>
+    <img src="assets/icon/book-color.png" alt="" *ngIf="activeTab == 'news'"/>
+    <ion-label>News</ion-label>
+  </ion-col>
+
+  <ion-col size="2.3" (click)="goToNetwork()" [ngClass]="{'active': activeTab == 'network'}">
+    <img src="assets/icon/people.svg" alt="" class="icon" *ngIf="activeTab != 'network'"/>
+    <img src="assets/icon/people-color.png" alt="" *ngIf="activeTab == 'network'"/>
+    <ion-label>Community</ion-label>
+  </ion-col>
+
+  <ion-col size="2.8">
+    <div class="icon-section" (click)="goToHome()">
+      <img src="assets/icon/newHomeIcon.svg" alt="" />
+      <!-- <p class="ion-no-margin">Home</p> -->
+    </div>
+  </ion-col>
+
+  <ion-col size="2.3" (click)="notification()" [ngClass]="{'active': activeTab == 'notification-center'}">
+    <img src="assets/icon/notification.svg" alt="" class="icon" *ngIf="activeTab != 'notification-center'"/>
+    <img src="assets/icon/notification-color.png" alt="" *ngIf="activeTab == 'notification-center'"/>
+    <ion-label>Notification</ion-label>
+  </ion-col>
+
+  <ion-col size="2.3" (click)="event()" [ngClass]="{'active': activeTab == 'calender-events'}">
+    <img src="assets/icon/event.svg" alt="" *ngIf="activeTab != 'calender-events'"/>
+    <img src="assets/icon/event-color.png" alt="" *ngIf="activeTab == 'calender-events'"/>
+    <ion-label>Event</ion-label>
+  </ion-col>
+
+  <div class="footer-border"></div>
+
+</ion-row>

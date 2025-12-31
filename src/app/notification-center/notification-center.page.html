@@ -1,0 +1,125 @@
+<!-- <ion-header [ngClass]="{'iosmode': isIOS}">
+  <h6 class="ion-no-margin">Notification Center</h6>
+</ion-header> -->
+
+<ion-content>
+  <ion-row class="customHeaderDasboard">
+    <ion-row class="header-section">
+      <ion-col size="2" class="profile-icon"> </ion-col>
+      <ion-col size="8" class="logo-icon">
+        <img src="assets/images/siliconvalley.png" alt=" " />
+      </ion-col>
+      <ion-col size="2" class="setting-img"> </ion-col>
+      <ion-col size="12" class="titleSection">
+        <h3 class="ion-no-margin">Notification Center</h3>
+      </ion-col>
+    </ion-row>
+  </ion-row>
+
+  <ion-row class="notification-section">
+    <ion-col
+      size="12"
+      class="ion-no-padding message-card"
+      *ngFor="let datanotification of notificationData.event"
+    >
+      <h5 class="ion-no-margin name-section">{{datanotification.title}}</h5>
+      <div
+        class="ion-no-margin notification-message"
+        innerHTML="{{datanotification.message}}"
+      ></div>
+      <span class="time"
+        >{{datanotification.updated_at.replace(' ', 'T') | date: "HH:mm"}}
+        ago</span
+      >
+    </ion-col>
+
+    <ion-col size="12" *ngIf="!notificationData.event">
+      <ion-skeleton-text
+        [animated]="true"
+        class="header-skeleton"
+        style="width: 40%"
+      ></ion-skeleton-text>
+      <ion-skeleton-text
+        [animated]="true"
+        class="upper-skeleton"
+      ></ion-skeleton-text>
+      <ion-skeleton-text
+        [animated]="true"
+        class="lower-skeleton"
+      ></ion-skeleton-text>
+    </ion-col>
+
+    <ion-col
+      size="12"
+      class="ion-no-padding no-notification"
+      *ngIf="notificationData.event == 0"
+    >
+      <p class="ion-no-margin">No Notification :)</p>
+    </ion-col>
+  </ion-row>
+
+  <!-- <ion-row class="message-section">
+    <h6 class="ion-no-margin">Today</h6>
+    <ion-col size="12" class="ion-no-padding message-card">
+      <ion-row>
+        <ion-col size="2" class="img-section ion-no-padding">
+          <img src="../../assets/images/profile.png" alt=" " />
+        </ion-col>
+        <ion-col size="10" class="details-section ion-no-padding">
+          <p class="ion-no-margin">David Warner Added newpost.</p>
+          <span class="time">8h ago</span>
+        </ion-col>
+      </ion-row>
+    </ion-col>
+
+    <ion-col size="12" class="ion-no-padding message-card">
+      <ion-row>
+        <ion-col size="2" class="img-section ion-no-padding">
+          <img src="../../assets/images/profile.png" alt=" " />
+        </ion-col>
+        <ion-col size="10" class="details-section ion-no-padding">
+          <p class="ion-no-margin name-section">Cheyen Levin <span> posted a shout-out</span></p>
+          <span class="time">1h ago</span>
+        </ion-col>
+      </ion-row>
+      <p class="outer-champion ion-no-margin"><img src="../../assets/icon/Place-Medal.svg" alt=" " />"Champion of the
+        quarter"</p>
+    </ion-col>
+
+  </ion-row>
+
+  <ion-row class="message-section">
+    <h6 class="ion-no-margin">Yesterday</h6>
+    <ion-col size="12" class="ion-no-padding message-card">
+      <ion-row>
+        <ion-col size="2" class="img-section ion-no-padding">
+          <img src="../../assets/images/profile.png" alt=" " />
+        </ion-col>
+        <ion-col size="10" class="details-section ion-no-padding">
+          <p class="ion-no-margin">Nikki cross from your "Business leaders" groupwants to complete“donstion work” ema
+            You have new friend suggestions:
+            CDMI and 2 others. </p>
+          <h6 class="read-more ion-no-margin">read more <span class="time">8h ago</span></h6>
+        </ion-col>
+      </ion-row>
+    </ion-col>
+
+    <ion-col size="12" class="ion-no-padding message-card">
+      <ion-row>
+        <ion-col size="2" class="img-section ion-no-padding">
+          <img src="../../assets/images/profile.png" alt=" " />
+        </ion-col>
+        <ion-col size="10" class="details-section ion-no-padding">
+          <p class="ion-no-margin">You have new friend suggestions:
+            CDMI and 2 others. </p>
+          <span class="time">1h ago</span>
+        </ion-col>
+      </ion-row>
+    </ion-col>
+
+  </ion-row> -->
+</ion-content>
+
+<ion-footer class="ion-no-border footer-section">
+  <app-tabs></app-tabs>
+</ion-footer>

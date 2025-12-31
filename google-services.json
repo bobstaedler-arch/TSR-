@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131757749034",
+    "project_id": "the-synergy-report",
+    "storage_bucket": "the-synergy-report.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131757749034:android:d7eebb28d5666f9eb3a453",
+        "android_client_info": {
+          "package_name": "com.mindmoverz.synergy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYcqQTi6zaIDXPXem1BJKM1RLNuU34QmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

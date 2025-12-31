@@ -1,0 +1,171 @@
+ion-header {
+  background-image: url(../../assets/images/community.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  ion-col {
+    background: rgba(0, 0, 0, 0.1);
+    padding: 40px 10px 10px;
+    .back-btn {
+      padding-bottom: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: start;
+      ion-back-button {
+        color: var(--ion-color-secondary-contrast);
+        font-size: 16px;
+        line-height: 19px;
+        --icon-padding-end: 10px;
+        --icon-font-size: 22px;
+        --icon-padding-start: 0px;
+      }
+    }
+
+    h3 {
+      color: var(--ion-color-secondary-contrast);
+      font-family: var(--font-SSB);
+      font-style: normal;
+      font-size: 24px;
+      line-height: 29px;
+    }
+  }
+}
+
+ion-content {
+  ion-row.featureRow {
+    padding: 25px 0 0;
+
+    ion-col {
+      padding: 0;
+
+      .title {
+        font-family: var(--font-SSB);
+        font-size: 20px;
+        line-height: 20px;
+        color: #0d253c;
+        padding-left: 14px;
+      }
+
+      swiper-container {
+        swiper-slide {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-direction: column;
+          padding: 10px;
+
+          ion-card {
+            margin: 0px 0px 7px 0px;
+            width: 100%;
+            height: 120px;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+          }
+
+          div {
+            font-family: var(--font-SM);
+            font-size: 15px;
+            line-height: 17px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            padding: 0;
+          }
+        }
+      }
+    }
+  }
+
+  #skeleton.featureRow {
+    width: 100%;
+
+    .itemInner {
+      width: 100%;
+      padding: 10px;
+
+      ion-label {
+        float: left;
+        width: 100%;
+
+        h3 {
+          float: left;
+          width: 100%;
+
+          .skeltonText_h3 {
+            width: 24%;
+            float: left;
+            height: 20px;
+          }
+        }
+
+        p {
+          float: left;
+          width: 100%;
+
+          .skeltonText_1 {
+            float: left;
+            margin: 10px;
+            width: 141px;
+            height: 133px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.frame-section {
+  // background-image:url(../../assets/images/shade-background.png);
+  // background-position:center;
+  // background-repeat: no-repeat;
+  // background-size: cover;
+  padding-top: 200px;
+}
+.default {
+  ion-col {
+    padding-top: 100px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+}
+.dataNotFound {
+  p {
+    font-size: 16px;
+    line-height: 20px;
+    font-family: var(--font-SSB);
+    color: #343a40;
+    padding: 20px 10px;
+  }
+}
+
+ion-content {
+  --background: url(../../assets/images/GradientDaboard.png) no-repeat
+    center/cover fixed;
+}
+.customHeaderDasboard {
+  position: fixed;
+  z-index: 9;
+  padding-top: 40px;
+  backdrop-filter: blur(10px); /* blur the background */
+  -webkit-backdrop-filter: blur(10px);
+}
+.whiteColor {
+  color: #fff !important;
+}
+.darkcolor {
+  color: #0a2342 !important;
+}
+.titleSection {
+  h3 {
+    color: var(--ion-color-secondary-contrast);
+    font-family: var(--font-SSB);
+    font-style: normal;
+    font-size: 24px;
+    line-height: 29px;
+    padding: 0px 10px 10px;
+    text-align: center;
+  }
+}
