@@ -4,7 +4,7 @@ export const environment = {
 export const version = 2.7;
 
 const serverUrl = 'https://dashboard.svsynergy.com/api';
-export const imageUrl = 'https://dashboard.svsynergy.com/upload/item'
+export const imageUrl = 'https://dashboard.svsynergy.com/upload/item/';
 
 export const register = `${serverUrl}/register`;
 export const login = `${serverUrl}/login`;
