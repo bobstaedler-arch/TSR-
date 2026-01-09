@@ -4,7 +4,11 @@ export const environment = {
 export const version = 2.7;
 
 const serverUrl = 'https://dashboard.svsynergy.com/api';
+<<<<<<< HEAD
 export const imageUrl = 'https://dashboard.svsynergy.com/upload/item/';
+=======
+export const imageUrl = 'https://dashboard.svsynergy.com/upload/item/'
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae
 
 export const register = `${serverUrl}/register`;
 export const login = `${serverUrl}/login`;
@@ -15,7 +19,11 @@ export const myProfile = `${serverUrl}/my-profile`;
 export const dashboard = `${serverUrl}/dashboard`;
 export const news = `${serverUrl}/news`;
 export const newsMedia = `${serverUrl}/news?category_name=media`;
+<<<<<<< HEAD
 export const allChannels = `${serverUrl}/ocean_contents`;
+=======
+export const allChannels = `${serverUrl}/ocean_conte`;
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae
 export const allChannel = `${serverUrl}/ocean-channels`;
 export const groups = `${serverUrl}/groups`;
 export const resetPassword = `${serverUrl}/change-password`;

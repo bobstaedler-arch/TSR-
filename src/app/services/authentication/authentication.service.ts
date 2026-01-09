@@ -44,7 +44,11 @@ export class AuthenticationService {
     var device_token = localStorage.getItem('device_token');
     var device_type =  isPlatform("android") ? "android" : (isPlatform("ios") ? "ios" : "web");
       // console.log("this.token = ", this.token)
+<<<<<<< HEAD
       // if (this.token) {
+=======
+       if (this.token) {
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae
         localStorage.setItem('USERTOKEN',"");
         console.log(validatetoken);
         console.log(JSON.stringify({device_id:info.identifier, device_token: device_token, device_type:device_type}))
@@ -60,10 +64,17 @@ export class AuthenticationService {
           }
           resolve(result);
         });
+<<<<<<< HEAD
       // } else {
       //   console.log("false else")
        //  this.authenticationState.next(false);
        //}
+=======
+       } else {
+      //   console.log("false else")
+         this.authenticationState.next(false);
+       }
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae
     });
   }
 

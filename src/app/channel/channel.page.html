@@ -9,6 +9,7 @@
   <ion-row class="channelRow">
     <ion-col size="12">
       <ion-row *ngIf="channelData && channelData.length > 0">
+<<<<<<< HEAD
         <ion-col
           size="4"
           class="all-channels-holder"
@@ -19,6 +20,11 @@
             [routerLink]="['/content/' , channel.id]"
             style="background-image: url({{imageUrl}}{{channel?.bg_img}}), url('../../assets/images/feature-image.jpg')"
           >
+=======
+        <ion-col size="4" class="all-channels-holder" *ngFor="let channel of channelData">
+          <ion-card class="card1" [routerLink]="['/content/' , channel.id]"
+            style="background-image: url({{imageUrl}}{{channel?.bg_img}}), url('../../assets/images/feature-image.jpg')">
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae
             <div class="all-channels">
               <!-- <img [src]="imageUrl+channel.img" class="channel-name" /> -->
             </div>
@@ -37,10 +43,18 @@
   </ion-row>
 </ion-content>
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae
 <ion-footer class="ion-no-border">
   <ion-row class="footer-section">
     <ion-col>
       <div class="footer-border"></div>
     </ion-col>
   </ion-row>
+<<<<<<< HEAD
 </ion-footer>
+=======
+</ion-footer>
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae

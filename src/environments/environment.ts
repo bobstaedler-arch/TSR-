@@ -7,10 +7,15 @@ export const environment = {
 };
 export const version = 2.7;
 
+<<<<<<< HEAD
 
 const serverUrl = 'https://dashboard.svsynergy.com/api';
 export const imageUrl = 'https://dashboard.svsynergy.com/upload/item/';
 
+=======
+const serverUrl = 'https://dashboard.svsynergy.com/api';
+export const imageUrl = 'https://dashboard.svsynergy.com/upload/item/'
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae
 
 export const register = `${serverUrl}/register`;
 export const login = `${serverUrl}/login`;
@@ -38,6 +43,11 @@ export const category = `${serverUrl}/category`;
 export const community = `${serverUrl}/community`;
 export const podcast = `${serverUrl}/podcast`;
 
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae
 // export const firebaseConfig = {
 //   apiKey: "AIzaSyBJY7tH4FsoikqF6rQkQvKKxVbcJYhEx60",
 //   authDomain: "splusni.firebaseapp.com",
@@ -49,6 +59,10 @@ export const podcast = `${serverUrl}/podcast`;
 //   measurementId: "G-BFJNGNKXP9"
 // };
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 9a95c48b60c8acf2267a35731dda72fdbb7284ae
 /*
  * For easier debugging in development mode, you can import the following file
  * to ignore zone related error stack frames such as `zone.run`, `zoneDelegate.invokeTask`.
